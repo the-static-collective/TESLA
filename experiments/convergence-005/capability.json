@@ -1,0 +1,20 @@
+{
+  "schema": "fieldwork.capability.v1",
+  "id": "bounded-model-revision-005",
+  "created": "2026-11-30T00:00:00Z",
+  "title": "Fault-aware model-family rejection and scoped revision",
+  "author": "FIELDWORK assistant experiment",
+  "version": "1",
+  "scope": "Finite controlled route-prefix intervention model with exact scalar cost observations, finite candidate family, at most one arbitrary replaced observation in each separately defined phase.",
+  "tags": [
+    "calculation",
+    "simulation",
+    "replication",
+    "hypothesis"
+  ],
+  "method": "Design disjoint discovery and validation probe sets with pairwise candidate output Hamming distance >=3. Select a unique model within one mismatch on discovery; freeze it for validation. HOLD on empty/ambiguous candidates or validation failure. Retain original observations. A separately proposed expanded grammar can be fit to prior evidence and pressure-tested on new probes; do not replace prior decisions.",
+  "evidence": "https://github.com/the-static-collective/TESLA/blob/genesis/fieldwork-001/experiments/convergence-005/result.json — 51 models, 325125 in-family model/transcript equivalence-class cases, all recovered, three of five clean outsider fixtures held, two observational aliases. https://github.com/the-static-collective/TESLA/blob/genesis/fieldwork-001/experiments/convergence-005/extension.json — targeted exploratory expansion to 345 candidates, five unique fits surviving 24 new synthetic probes each. No independent review.",
+  "reproduce": "Run node experiments/convergence-005/run.cjs and compare to result.json; run node experiments/convergence-005/extend.cjs and compare to extension.json. Read README.md before interpreting.",
+  "limits": "Finite known feature grammar, exact scalar readings, controlled resettable interventions. Independent per-phase fault budgets, no correlated faults or stochastic noise. Compatibility is not truth. Unknown models can agree on all sampled observations. Expanded grammar hand-designed after seeing outsider results, not autonomous discovery or blind independent validation. No physical or native donor execution.",
+  "rights": "Original synthetic artifacts contributed for owner review; redistribution terms require owner confirmation."
+}
