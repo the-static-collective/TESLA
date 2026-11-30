@@ -1,0 +1,203 @@
+{
+  "schema": "fieldwork.convergence-009.streaming.v1",
+  "status": "EXACT_FINITE_STREAMING_RANK_HELD",
+  "method": "Count prefix histories per endpoint, rank predecessor blocks in deterministic order, carry rank within actual endpoint class; append event by offset+old rank. Decode backward by locating predecessor block. Trusted exact endpoint, known model/context/horizon, bit length and rank framing. This is a mutable accumulator, not append-only witness chain.",
+  "fixtures": [
+    {
+      "context": {
+        "name": "nondegenerate",
+        "x": 2,
+        "y": 3,
+        "q": 1
+      },
+      "checked": 62208,
+      "mean": 11.05296746399177,
+      "min": 0,
+      "max": 14,
+      "peak": 14,
+      "conditionalWidthBoundMatched": true,
+      "trace": {
+        "initial": -4,
+        "word": [
+          "SD-001@1",
+          "SD-001@1",
+          "SD-001@1",
+          "SD-001@1",
+          "SD-001@1"
+        ],
+        "history": [
+          {
+            "t": 0,
+            "z": -4,
+            "rank": "0",
+            "bits": 0
+          },
+          {
+            "t": 1,
+            "z": 2,
+            "rank": "0",
+            "bits": 2
+          },
+          {
+            "t": 2,
+            "z": 8,
+            "rank": "1",
+            "bits": 4
+          },
+          {
+            "t": 3,
+            "z": 14,
+            "rank": "54",
+            "bits": 7
+          },
+          {
+            "t": 4,
+            "z": 20,
+            "rank": "226",
+            "bits": 9
+          },
+          {
+            "t": 5,
+            "z": 26,
+            "rank": "697",
+            "bits": 11
+          }
+        ],
+        "endpoint": 26,
+        "rank": "697",
+        "bits": 11
+      }
+    },
+    {
+      "context": {
+        "name": "degenerate",
+        "x": 0,
+        "y": 2,
+        "q": 0
+      },
+      "checked": 62208,
+      "mean": 13.207786779835391,
+      "min": 0,
+      "max": 15,
+      "peak": 15,
+      "conditionalWidthBoundMatched": true,
+      "trace": {
+        "initial": -4,
+        "word": [
+          "SD-001@1",
+          "SD-001@1",
+          "SD-001@1",
+          "SD-001@1",
+          "SD-001@1"
+        ],
+        "history": [
+          {
+            "t": 0,
+            "z": -4,
+            "rank": "0",
+            "bits": 0
+          },
+          {
+            "t": 1,
+            "z": -4,
+            "rank": "0",
+            "bits": 2
+          },
+          {
+            "t": 2,
+            "z": -4,
+            "rank": "0",
+            "bits": 5
+          },
+          {
+            "t": 3,
+            "z": -4,
+            "rank": "1",
+            "bits": 7
+          },
+          {
+            "t": 4,
+            "z": -4,
+            "rank": "11",
+            "bits": 9
+          },
+          {
+            "t": 5,
+            "z": -4,
+            "rank": "79",
+            "bits": 11
+          }
+        ],
+        "endpoint": -4,
+        "rank": "79",
+        "bits": 11
+      }
+    },
+    {
+      "context": {
+        "name": "signed context transfer",
+        "x": 1,
+        "y": -2,
+        "q": 0
+      },
+      "checked": 62208,
+      "mean": 12.523083847736626,
+      "min": 0,
+      "max": 14,
+      "peak": 14,
+      "conditionalWidthBoundMatched": true,
+      "trace": {
+        "initial": -4,
+        "word": [
+          "SD-001@1",
+          "SD-001@1",
+          "SD-001@1",
+          "SD-001@1",
+          "SD-002@1"
+        ],
+        "history": [
+          {
+            "t": 0,
+            "z": -4,
+            "rank": "0",
+            "bits": 0
+          },
+          {
+            "t": 1,
+            "z": -6,
+            "rank": "0",
+            "bits": 0
+          },
+          {
+            "t": 2,
+            "z": -8,
+            "rank": "2",
+            "bits": 2
+          },
+          {
+            "t": 3,
+            "z": -10,
+            "rank": "12",
+            "bits": 4
+          },
+          {
+            "t": 4,
+            "z": -12,
+            "rank": "52",
+            "bits": 6
+          },
+          {
+            "t": 5,
+            "z": -13,
+            "rank": "173",
+            "bits": 10
+          }
+        ],
+        "endpoint": -13,
+        "rank": "173",
+        "bits": 10
+      }
+    }
+  ],
+  "limits": "Exact counts may grow exponentially in bits and reachable states. Precompute tables from known finite model, not future actual transitions. The rank is optimal fixed-width per known endpoint, not globally optimal for all coding/framing schemes. Mutable compressed rank is not an independently attributable receipt; intermediate replay/verification, fault protection, privacy, model uncertainty and table cost require separate analysis."
+}
