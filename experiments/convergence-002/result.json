@@ -1,0 +1,1305 @@
+{
+  "schema": "fieldwork.convergence-002.v1",
+  "status": "FINITE_SYNTHETIC_MODEL",
+  "assumptions": "Known initial zero wear, exact final wear, known event count and graph, known cost/update rule; every admissible route choice enumerated. Wear increments on every traversed edge, route admissible within 1 of minimum base+wear cost. Selected edge counters sampled at each interior cut. Fault model is one missing or changed scalar receipt, not a whole sensor or time slice. No stochastic or physical validation.",
+  "fixtures": [
+    {
+      "name": "wear-feedback diamond",
+      "base": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          4,
+          3
+        ],
+        [
+          2,
+          4,
+          1
+        ]
+      ],
+      "horizon": 6,
+      "slack": 1,
+      "counts": [
+        1,
+        4,
+        8,
+        16,
+        32,
+        56,
+        104
+      ],
+      "histories": 104,
+      "finalStates": 6,
+      "largestCollision": 48,
+      "sameFinalPairs": 1420,
+      "schedules": [
+        {
+          "internalCuts": 0,
+          "bestDistinct": 6,
+          "fullyRecovering": 0
+        },
+        {
+          "internalCuts": 1,
+          "bestDistinct": 20,
+          "fullyRecovering": 0
+        },
+        {
+          "internalCuts": 2,
+          "bestDistinct": 52,
+          "fullyRecovering": 0
+        },
+        {
+          "internalCuts": 3,
+          "bestDistinct": 70,
+          "fullyRecovering": 0
+        },
+        {
+          "internalCuts": 4,
+          "bestDistinct": 88,
+          "fullyRecovering": 0
+        },
+        {
+          "internalCuts": 5,
+          "bestDistinct": 104,
+          "fullyRecovering": 1
+        }
+      ],
+      "designs": [
+        {
+          "requiredDistance": 1,
+          "channels": [
+            0,
+            1
+          ],
+          "achievedDistance": 2,
+          "optimalCount": 8,
+          "scalarReceipts": 10
+        },
+        {
+          "requiredDistance": 2,
+          "channels": [
+            0,
+            1
+          ],
+          "achievedDistance": 2,
+          "optimalCount": 4,
+          "scalarReceipts": 10
+        },
+        {
+          "requiredDistance": 3,
+          "channels": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "achievedDistance": 4,
+          "optimalCount": 5,
+          "scalarReceipts": 20
+        }
+      ],
+      "allChannelsDistance": 4,
+      "oneCutWitness": {
+        "routeA": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "routeB": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "statesA": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          [
+            3,
+            3,
+            2,
+            2,
+            0
+          ],
+          [
+            3,
+            3,
+            3,
+            3,
+            0
+          ]
+        ],
+        "statesB": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          [
+            2,
+            2,
+            3,
+            3,
+            0
+          ],
+          [
+            3,
+            3,
+            3,
+            3,
+            0
+          ]
+        ],
+        "changedCuts": [
+          5
+        ]
+      },
+      "decodeChecks": {
+        "targetRoute": [
+          0,
+          1,
+          0,
+          1,
+          2,
+          3
+        ],
+        "exactFinal": [
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        "corrections": 20,
+        "erasures": 20,
+        "channels": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "allSelections": [
+        {
+          "channels": [],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            1
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            1
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            2
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            2
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            1,
+            2
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            0,
+            1,
+            2
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            3
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            3
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            1,
+            3
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            1,
+            3
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            2,
+            3
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            0,
+            2,
+            3
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            1,
+            2,
+            3
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "distance": 4
+        },
+        {
+          "channels": [
+            4
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            4
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            1,
+            4
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            0,
+            1,
+            4
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            2,
+            4
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            0,
+            2,
+            4
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            1,
+            2,
+            4
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "distance": 3
+        },
+        {
+          "channels": [
+            3,
+            4
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            0,
+            3,
+            4
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            1,
+            3,
+            4
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "distance": 3
+        },
+        {
+          "channels": [
+            2,
+            3,
+            4
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "distance": 3
+        },
+        {
+          "channels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "distance": 3
+        },
+        {
+          "channels": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "distance": 4
+        }
+      ]
+    },
+    {
+      "name": "wear-feedback diamond plus bypass",
+      "base": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "paths": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          3,
+          5,
+          2
+        ]
+      ],
+      "horizon": 6,
+      "slack": 1,
+      "counts": [
+        1,
+        5,
+        15,
+        38,
+        88,
+        212,
+        484
+      ],
+      "histories": 484,
+      "finalStates": 14,
+      "largestCollision": 62,
+      "sameFinalPairs": 9450,
+      "schedules": [
+        {
+          "internalCuts": 0,
+          "bestDistinct": 14,
+          "fullyRecovering": 0
+        },
+        {
+          "internalCuts": 1,
+          "bestDistinct": 70,
+          "fullyRecovering": 0
+        },
+        {
+          "internalCuts": 2,
+          "bestDistinct": 142,
+          "fullyRecovering": 0
+        },
+        {
+          "internalCuts": 3,
+          "bestDistinct": 226,
+          "fullyRecovering": 0
+        },
+        {
+          "internalCuts": 4,
+          "bestDistinct": 350,
+          "fullyRecovering": 0
+        },
+        {
+          "internalCuts": 5,
+          "bestDistinct": 484,
+          "fullyRecovering": 1
+        }
+      ],
+      "designs": [
+        {
+          "requiredDistance": 1,
+          "channels": [
+            0,
+            1,
+            2
+          ],
+          "achievedDistance": 1,
+          "optimalCount": 16,
+          "scalarReceipts": 15
+        },
+        {
+          "requiredDistance": 2,
+          "channels": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "achievedDistance": 2,
+          "optimalCount": 9,
+          "scalarReceipts": 20
+        },
+        {
+          "requiredDistance": 3,
+          "channels": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "achievedDistance": 3,
+          "optimalCount": 1,
+          "scalarReceipts": 25
+        }
+      ],
+      "allChannelsDistance": 3,
+      "oneCutWitness": {
+        "routeA": [
+          0,
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        "routeB": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        "statesA": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            3,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            4,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ],
+        "statesB": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            3,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            4,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ],
+        "changedCuts": [
+          3
+        ]
+      },
+      "decodeChecks": {
+        "targetRoute": [
+          0,
+          0,
+          1,
+          2,
+          0,
+          3
+        ],
+        "exactFinal": [
+          3,
+          2,
+          1,
+          1,
+          2,
+          1
+        ],
+        "corrections": 25,
+        "erasures": 25,
+        "channels": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "allSelections": [
+        {
+          "channels": [],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            1
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            1
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            2
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            2
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            1,
+            2
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            1,
+            2
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            3
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            3
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            1,
+            3
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            1,
+            3
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            2,
+            3
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            2,
+            3
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            1,
+            2,
+            3
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            4
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            4
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            1,
+            4
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            1,
+            4
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            2,
+            4
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            2,
+            4
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            1,
+            2,
+            4
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            3,
+            4
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            3,
+            4
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            1,
+            3,
+            4
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            2,
+            3,
+            4
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "distance": 3
+        },
+        {
+          "channels": [
+            5
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            5
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            1,
+            5
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            1,
+            5
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            2,
+            5
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            2,
+            5
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            1,
+            2,
+            5
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            3,
+            5
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            3,
+            5
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            1,
+            3,
+            5
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            2,
+            3,
+            5
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            4,
+            5
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            4,
+            5
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            1,
+            4,
+            5
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            2,
+            4,
+            5
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            3,
+            4,
+            5
+          ],
+          "distance": 0
+        },
+        {
+          "channels": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "distance": 1
+        },
+        {
+          "channels": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "distance": 2
+        },
+        {
+          "channels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "distance": 3
+        }
+      ]
+    }
+  ]
+}
