@@ -1,0 +1,45 @@
+{
+  "schema": "motif.reason-case/v1",
+  "question": "What redundancy distinguishes detection from correction in exact pair-difference calibration?",
+  "goal": "Choose a bounded discriminating synthetic observation.",
+  "context": "Retrospective fixture for independently rerunning hypothesis discrimination; original computation already completed; no physical or provider claims.",
+  "hypotheses": [
+    {
+      "id": "tree-sufficient",
+      "predictions": {
+        "erase-tree": "yes",
+        "correct-cycle": "yes"
+      },
+      "plan": "Challenge tree sufficiency by deleting one edge."
+    },
+    {
+      "id": "cycle-sufficient",
+      "predictions": {
+        "erase-tree": "no",
+        "correct-cycle": "yes"
+      },
+      "plan": "Challenge correction using two distinct states differing across a two-edge cut."
+    },
+    {
+      "id": "three-cut",
+      "predictions": {
+        "erase-tree": "no",
+        "correct-cycle": "no"
+      },
+      "plan": "Test a graph with minimum edge cut three for one corrupted measurement."
+    }
+  ],
+  "tests": [
+    {
+      "id": "erase-tree",
+      "cost": 0.01,
+      "risk": 0
+    },
+    {
+      "id": "correct-cycle",
+      "cost": 0.02,
+      "risk": 0
+    }
+  ],
+  "reports": []
+}
