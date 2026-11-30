@@ -1,0 +1,21 @@
+{
+  "schema": "fieldwork.capability.v1",
+  "id": "conservation-of-witness-009",
+  "created": "2026-11-30T00:00:00Z",
+  "title": "Causal predecessor-fiber receipts and streaming history rank",
+  "author": "FIELDWORK assistant experiment",
+  "version": "1",
+  "scope": "Known finite initial states and exact deterministic affine update alphabet from 008; fixed trusted context and horizon; all operator sequences allowed; trusted final state. Recover initial state with known word or complete history with unknown word.",
+  "tags": [
+    "calculation",
+    "simulation",
+    "memory",
+    "provenance",
+    "replication"
+  ],
+  "method": "For known word capture first irreversible transition's predecessor rank, invert its known injective prefix. For unknown word append fixed-width local predecessor index, decode backward. Alternative mutable rank uses exact prefix multiplicities and predecessor block offsets; rank update is causal and meets endpoint-conditioned fixed-width lower bound. Keep parity detection separate from recovery.",
+  "evidence": "https://github.com/the-static-collective/TESLA/blob/genesis/fieldwork-001/experiments/convergence-009/result.json and https://github.com/the-static-collective/TESLA/blob/genesis/fieldwork-001/experiments/convergence-009/streaming.json — each of two full-history schemes recovered 186624 histories across three contexts; 3134430 single-bit parity checks on local framed receipts; streaming means 11.052967,13.207787,12.523084 bits; max widths 14,15,14. No independent review.",
+  "reproduce": "node experiments/convergence-009/run.cjs; compare result.json. node experiments/convergence-009/streaming.cjs; compare streaming.json. Read README.md.",
+  "limits": "Exact finite model, trusted context/endpoint/framing, no unknown operations or correlated errors. Fixed-width per endpoint optimality only; excludes metadata, tables, compute, and security. Parity detects one bit substitution but does not correct, authenticate or protect truncation. Mutable rank is not an append-only log or independently attributable witness. Synthetic same-author tests; no native donor invocation.",
+  "rights": "Original synthetic artifacts contributed for repository owner review; public redistribution terms require owner confirmation."
+}
