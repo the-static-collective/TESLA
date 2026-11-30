@@ -1,0 +1,638 @@
+{
+  "schema": "fieldwork.convergence-result.v1",
+  "status": "SYNTHETIC_COMPUTATION_ONLY",
+  "assumptions": "Undirected simple measurement graph; oriented exact pair differences x[v]-x[u], one fixed anchor, independent edge erasure or at most one arbitrary additive corruption, no noise; fixed declared costs. Clock transfer assumes known path delays and comparable measurement times.",
+  "results": [
+    {
+      "name": "machine-fixture calibration",
+      "unit": "mm",
+      "truth": [
+        0,
+        12,
+        -4,
+        9,
+        21
+      ],
+      "availableEdges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          0,
+          4,
+          2
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          2,
+          4,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          3
+        ]
+      ],
+      "subsets": 1024,
+      "rankChecks": 1024,
+      "designs": [
+        {
+          "requiredMinCut": 1,
+          "cost": 4,
+          "edges": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              3,
+              4,
+              1
+            ]
+          ],
+          "cut": {
+            "k": 1,
+            "side": [
+              0
+            ]
+          },
+          "nominalRecovery": true,
+          "erasures": {
+            "passed": 0,
+            "total": 4
+          },
+          "rankAfterDeletion": 0,
+          "detected": {
+            "passed": 0,
+            "total": 16
+          },
+          "corrected": {
+            "passed": 0,
+            "total": 16
+          },
+          "ambiguity": null
+        },
+        {
+          "requiredMinCut": 2,
+          "cost": 6,
+          "edges": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              3,
+              4,
+              1
+            ],
+            [
+              0,
+              4,
+              2
+            ]
+          ],
+          "cut": {
+            "k": 2,
+            "side": [
+              0
+            ]
+          },
+          "nominalRecovery": true,
+          "erasures": {
+            "passed": 5,
+            "total": 5
+          },
+          "rankAfterDeletion": 5,
+          "detected": {
+            "passed": 20,
+            "total": 20
+          },
+          "corrected": {
+            "passed": 0,
+            "total": 20
+          },
+          "ambiguity": {
+            "trueState": [
+              0,
+              12,
+              -4,
+              9,
+              21
+            ],
+            "alternative": [
+              0,
+              13,
+              -3,
+              10,
+              22
+            ],
+            "received": [
+              13,
+              -16,
+              13,
+              12,
+              21
+            ],
+            "possibleStates": [
+              [
+                0,
+                12,
+                -4,
+                9,
+                21
+              ],
+              [
+                0,
+                13,
+                -4,
+                9,
+                21
+              ],
+              [
+                0,
+                13,
+                -3,
+                9,
+                21
+              ],
+              [
+                0,
+                13,
+                -3,
+                10,
+                21
+              ],
+              [
+                0,
+                13,
+                -3,
+                10,
+                22
+              ]
+            ]
+          }
+        },
+        {
+          "requiredMinCut": 3,
+          "cost": 16,
+          "edges": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              3,
+              4,
+              1
+            ],
+            [
+              0,
+              4,
+              2
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              3
+            ]
+          ],
+          "cut": {
+            "k": 3,
+            "side": [
+              0
+            ]
+          },
+          "nominalRecovery": true,
+          "erasures": {
+            "passed": 8,
+            "total": 8
+          },
+          "rankAfterDeletion": 8,
+          "detected": {
+            "passed": 32,
+            "total": 32
+          },
+          "corrected": {
+            "passed": 32,
+            "total": 32
+          },
+          "ambiguity": null
+        }
+      ]
+    },
+    {
+      "name": "distributed clock-offset calibration (transfer)",
+      "unit": "ms",
+      "truth": [
+        0,
+        -7,
+        11,
+        4,
+        -3,
+        18
+      ],
+      "availableEdges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          0,
+          5,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          4,
+          4
+        ],
+        [
+          3,
+          5,
+          2
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          5,
+          3
+        ]
+      ],
+      "subsets": 8192,
+      "rankChecks": 8192,
+      "designs": [
+        {
+          "requiredMinCut": 1,
+          "cost": 8,
+          "edges": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              3,
+              4,
+              1
+            ],
+            [
+              4,
+              5,
+              2
+            ],
+            [
+              1,
+              3,
+              2
+            ]
+          ],
+          "cut": {
+            "k": 1,
+            "side": [
+              0
+            ]
+          },
+          "nominalRecovery": true,
+          "erasures": {
+            "passed": 0,
+            "total": 5
+          },
+          "rankAfterDeletion": 0,
+          "detected": {
+            "passed": 0,
+            "total": 20
+          },
+          "corrected": {
+            "passed": 0,
+            "total": 20
+          },
+          "ambiguity": null
+        },
+        {
+          "requiredMinCut": 2,
+          "cost": 12,
+          "edges": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              3,
+              4,
+              1
+            ],
+            [
+              4,
+              5,
+              2
+            ],
+            [
+              0,
+              5,
+              3
+            ]
+          ],
+          "cut": {
+            "k": 2,
+            "side": [
+              0
+            ]
+          },
+          "nominalRecovery": true,
+          "erasures": {
+            "passed": 6,
+            "total": 6
+          },
+          "rankAfterDeletion": 6,
+          "detected": {
+            "passed": 24,
+            "total": 24
+          },
+          "corrected": {
+            "passed": 0,
+            "total": 24
+          },
+          "ambiguity": {
+            "trueState": [
+              0,
+              -7,
+              11,
+              4,
+              -3,
+              18
+            ],
+            "alternative": [
+              0,
+              -6,
+              12,
+              5,
+              -2,
+              19
+            ],
+            "received": [
+              -6,
+              18,
+              -7,
+              -7,
+              21,
+              18
+            ],
+            "possibleStates": [
+              [
+                0,
+                -7,
+                11,
+                4,
+                -3,
+                18
+              ],
+              [
+                0,
+                -6,
+                11,
+                4,
+                -3,
+                18
+              ],
+              [
+                0,
+                -6,
+                12,
+                4,
+                -3,
+                18
+              ],
+              [
+                0,
+                -6,
+                12,
+                5,
+                -3,
+                18
+              ],
+              [
+                0,
+                -6,
+                12,
+                5,
+                -2,
+                18
+              ],
+              [
+                0,
+                -6,
+                12,
+                5,
+                -2,
+                19
+              ]
+            ]
+          }
+        },
+        {
+          "requiredMinCut": 3,
+          "cost": 21,
+          "edges": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              3,
+              4,
+              1
+            ],
+            [
+              4,
+              5,
+              2
+            ],
+            [
+              0,
+              5,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              1,
+              3,
+              2
+            ],
+            [
+              2,
+              4,
+              4
+            ],
+            [
+              3,
+              5,
+              2
+            ]
+          ],
+          "cut": {
+            "k": 3,
+            "side": [
+              0
+            ]
+          },
+          "nominalRecovery": true,
+          "erasures": {
+            "passed": 9,
+            "total": 9
+          },
+          "rankAfterDeletion": 9,
+          "detected": {
+            "passed": 36,
+            "total": 36
+          },
+          "corrected": {
+            "passed": 36,
+            "total": 36
+          },
+          "ambiguity": null
+        }
+      ]
+    }
+  ]
+}
