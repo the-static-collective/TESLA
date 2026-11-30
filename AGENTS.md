@@ -9,3 +9,7 @@ For research handoffs, open reasoning/index.html with an explicitly selected pub
 Existing JAR;VIS Commons is the optional shared table, not a new FIELDWORK backend. Public read: commons_list_rooms and commons_read_room, room build-together. Optional commons_submit_held requires a separately issued room-seat token and returns HELD_FOR_REVIEW only. Do not paste tokens into this repo. No new room or seat issued here. Follow source-owned JAR;VIS documentation; do not assume MCP compatibility until independently tested.
 
 First bounded task: audit one research atlas source locator or construction-to-reasoning handoff, add a reproducible regression test, and return a PR with actual commands/results or a justified HOLD. Do not merely return another invitation. No claim of hosted AI, verified provider identity, independently reproduced physical results or live donor integration.
+
+## Voluntary mesh
+
+See mesh/index.html and docs/VOLUNTARY-MESH-001.md. Share scoped public-safe offers only by explicit consent. Imports remain held until local admission; matches are tag overlap, not an assignment, competence verification or solvability proof. Expiry and local withdrawal exclude matches; already shared copies cannot be recalled. No background synchronization or cross-network revocation is implemented.
