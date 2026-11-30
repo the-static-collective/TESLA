@@ -1,0 +1,990 @@
+{
+  "schema": "fieldwork.convergence-005.v1",
+  "status": "FINITE_SYNTHETIC_MODEL_REVISION",
+  "assumptions": "Controlled resettable route-prefix interventions, exact scalar outputs, independent budget at most one arbitrary replacement per phase, known baseline and declared finite feature grammar. Discovery and validation schedules designed from candidate predictions only before outcomes; disjoint prefix lengths. No unknown-world guarantees.",
+  "features": [
+    "cross-edge gain",
+    "cross-edge transfer",
+    "repeat history",
+    "threshold wear",
+    "switch history"
+  ],
+  "models": [
+    {
+      "id": "BASE",
+      "c": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F1x1",
+      "c": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F1x1+F2x1",
+      "c": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F1x1+F2x2",
+      "c": [
+        1,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F1x1+F3x1",
+      "c": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F1x1+F3x2",
+      "c": [
+        1,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F1x1+F4x1",
+      "c": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "F1x1+F4x2",
+      "c": [
+        1,
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "F1x1+F5x1",
+      "c": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "F1x1+F5x2",
+      "c": [
+        1,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "F1x2",
+      "c": [
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F1x2+F2x1",
+      "c": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F1x2+F2x2",
+      "c": [
+        2,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F1x2+F3x1",
+      "c": [
+        2,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F1x2+F3x2",
+      "c": [
+        2,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F1x2+F4x1",
+      "c": [
+        2,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "F1x2+F4x2",
+      "c": [
+        2,
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "F1x2+F5x1",
+      "c": [
+        2,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "F1x2+F5x2",
+      "c": [
+        2,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "F2x1",
+      "c": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F2x1+F3x1",
+      "c": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F2x1+F3x2",
+      "c": [
+        0,
+        1,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F2x1+F4x1",
+      "c": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "F2x1+F4x2",
+      "c": [
+        0,
+        1,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "F2x1+F5x1",
+      "c": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "F2x1+F5x2",
+      "c": [
+        0,
+        1,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "F2x2",
+      "c": [
+        0,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F2x2+F3x1",
+      "c": [
+        0,
+        2,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F2x2+F3x2",
+      "c": [
+        0,
+        2,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F2x2+F4x1",
+      "c": [
+        0,
+        2,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "F2x2+F4x2",
+      "c": [
+        0,
+        2,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "F2x2+F5x1",
+      "c": [
+        0,
+        2,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "F2x2+F5x2",
+      "c": [
+        0,
+        2,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "F3x1",
+      "c": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F3x1+F4x1",
+      "c": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "F3x1+F4x2",
+      "c": [
+        0,
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "F3x1+F5x1",
+      "c": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "F3x1+F5x2",
+      "c": [
+        0,
+        0,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "F3x2",
+      "c": [
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "F3x2+F4x1",
+      "c": [
+        0,
+        0,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "F3x2+F4x2",
+      "c": [
+        0,
+        0,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "F3x2+F5x1",
+      "c": [
+        0,
+        0,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "F3x2+F5x2",
+      "c": [
+        0,
+        0,
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "id": "F4x1",
+      "c": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "F4x1+F5x1",
+      "c": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "F4x1+F5x2",
+      "c": [
+        0,
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "F4x2",
+      "c": [
+        0,
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "F4x2+F5x1",
+      "c": [
+        0,
+        0,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "F4x2+F5x2",
+      "c": [
+        0,
+        0,
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "F5x1",
+      "c": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "F5x2",
+      "c": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    }
+  ],
+  "discovery": {
+    "probes": [
+      {
+        "seq": [
+          2,
+          2,
+          0,
+          2
+        ],
+        "probe": 2,
+        "base": 13,
+        "f": [
+          3,
+          4,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "seq": [
+          2,
+          0,
+          2,
+          2
+        ],
+        "probe": 2,
+        "base": 13,
+        "f": [
+          3,
+          4,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "seq": [
+          2,
+          3,
+          2,
+          2
+        ],
+        "probe": 2,
+        "base": 13,
+        "f": [
+          4,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "seq": [
+          3,
+          2,
+          3,
+          2
+        ],
+        "probe": 3,
+        "base": 11,
+        "f": [
+          4,
+          0,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "seq": [
+          2,
+          3,
+          2,
+          3
+        ],
+        "probe": 3,
+        "base": 11,
+        "f": [
+          4,
+          0,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "seq": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "probe": 3,
+        "base": 9,
+        "f": [
+          1,
+          0,
+          0,
+          3,
+          1
+        ]
+      }
+    ],
+    "minimumDistance": 3
+  },
+  "validation": {
+    "probes": [
+      {
+        "seq": [
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "probe": 2,
+        "base": 12,
+        "f": [
+          2,
+          5,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "seq": [
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        "probe": 2,
+        "base": 14,
+        "f": [
+          3,
+          5,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "seq": [
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        "probe": 2,
+        "base": 14,
+        "f": [
+          3,
+          5,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "seq": [
+          3,
+          3,
+          3,
+          0,
+          0
+        ],
+        "probe": 3,
+        "base": 14,
+        "f": [
+          3,
+          0,
+          0,
+          4,
+          1
+        ]
+      },
+      {
+        "seq": [
+          0,
+          3,
+          0,
+          1,
+          0
+        ],
+        "probe": 3,
+        "base": 10,
+        "f": [
+          1,
+          0,
+          0,
+          3,
+          4
+        ]
+      },
+      {
+        "seq": [
+          2,
+          3,
+          2,
+          1,
+          0
+        ],
+        "probe": 3,
+        "base": 10,
+        "f": [
+          3,
+          0,
+          0,
+          1,
+          4
+        ]
+      }
+    ],
+    "minimumDistance": 3
+  },
+  "inFamily": {
+    "total": 325125,
+    "clean": 51,
+    "oneDiscoveryOnly": 3774,
+    "oneValidationOnly": 4284,
+    "bothPhases": 317016,
+    "allRecovered": true
+  },
+  "outsideFamily": [
+    {
+      "id": "three simultaneous terms",
+      "state": "HOLD_MODEL_FAMILY",
+      "baselineD": 6,
+      "baselineV": 6,
+      "candidates": [],
+      "discovery": [
+        21,
+        21,
+        21,
+        15,
+        15,
+        10
+      ],
+      "validation": [
+        22,
+        24,
+        24,
+        17,
+        11,
+        13
+      ],
+      "laterChallenge": {
+        "specimen": {
+          "seq": [
+            0,
+            1,
+            2,
+            3,
+            0,
+            1
+          ],
+          "probe": 2,
+          "base": 11,
+          "f": [
+            2,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        "actual": 16,
+        "predicted": null
+      }
+    },
+    {
+      "id": "unmodeled negative coupling",
+      "state": "HOLD_MODEL_FAMILY",
+      "baselineD": 3,
+      "baselineV": 3,
+      "candidates": [],
+      "discovery": [
+        5,
+        5,
+        7,
+        11,
+        11,
+        9
+      ],
+      "validation": [
+        2,
+        4,
+        4,
+        14,
+        10,
+        10
+      ],
+      "laterChallenge": {
+        "specimen": {
+          "seq": [
+            0,
+            1,
+            2,
+            3,
+            0,
+            1
+          ],
+          "probe": 2,
+          "base": 11,
+          "f": [
+            2,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        "actual": 5,
+        "predicted": null
+      }
+    },
+    {
+      "id": "late-onset mechanism",
+      "state": "HOLD_VALIDATION",
+      "candidate": "BASE",
+      "discoveryMismatches": 0,
+      "validationMismatches": 6,
+      "baselineD": 0,
+      "baselineV": 6,
+      "discovery": [
+        13,
+        13,
+        13,
+        11,
+        11,
+        9
+      ],
+      "validation": [
+        19,
+        21,
+        21,
+        21,
+        17,
+        17
+      ],
+      "laterChallenge": {
+        "specimen": {
+          "seq": [
+            0,
+            1,
+            2,
+            3,
+            0,
+            1
+          ],
+          "probe": 2,
+          "base": 11,
+          "f": [
+            2,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        "actual": 18,
+        "predicted": 11
+      }
+    },
+    {
+      "id": "beyond experimental horizon",
+      "state": "BASE_COMPATIBLE",
+      "candidate": "BASE",
+      "discoveryMismatches": 0,
+      "validationMismatches": 0,
+      "baselineD": 0,
+      "baselineV": 0,
+      "discovery": [
+        13,
+        13,
+        13,
+        11,
+        11,
+        9
+      ],
+      "validation": [
+        12,
+        14,
+        14,
+        14,
+        10,
+        10
+      ],
+      "laterChallenge": {
+        "specimen": {
+          "seq": [
+            0,
+            1,
+            2,
+            3,
+            0,
+            1
+          ],
+          "probe": 2,
+          "base": 11,
+          "f": [
+            2,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        "actual": 18,
+        "predicted": 11
+      }
+    },
+    {
+      "id": "alias of an extension until later",
+      "state": "REVISION_SUPPORTED_WITHIN_FAMILY",
+      "candidate": "F1x1",
+      "discoveryMismatches": 0,
+      "validationMismatches": 0,
+      "baselineD": 6,
+      "baselineV": 6,
+      "discovery": [
+        16,
+        16,
+        17,
+        15,
+        15,
+        10
+      ],
+      "validation": [
+        14,
+        17,
+        17,
+        17,
+        11,
+        13
+      ],
+      "laterChallenge": {
+        "specimen": {
+          "seq": [
+            0,
+            1,
+            2,
+            3,
+            0,
+            1
+          ],
+          "probe": 2,
+          "base": 11,
+          "f": [
+            2,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        "actual": 20,
+        "predicted": 13
+      }
+    }
+  ]
+}
