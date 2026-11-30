@@ -1,0 +1,19 @@
+{
+  "schema": "fieldwork.capability.v1",
+  "id": "relational-reconstruction-001",
+  "created": "2026-11-30T00:00:00Z",
+  "title": "Minimum-cut calibration and single-error correction",
+  "author": "FIELDWORK assistant experiment",
+  "scope": "Exact oriented pair differences on finite undirected simple graphs with one known anchor; minimize declared edge cost for nominal, erasure/detection or single-error correction guarantees.",
+  "tags": [
+    "calculation",
+    "simulation",
+    "replication"
+  ],
+  "method": "Enumerate subsets; compute minimum cut by partitions, independently cross-check connectivity via reduced incidence-matrix rank; reconstruct via graph propagation and verify all residuals; correct one bad edge by testing omission of each possible edge and requiring a unique consistent candidate within one mismatch.",
+  "evidence": "https://github.com/the-static-collective/TESLA/blob/genesis/fieldwork-001/experiments/convergence-001/result.json — 9216 graph subsets, 9216 rank comparisons, all 68 single-edge corruption cases corrected for min-cut-3 designs across two synthetic fixtures; min-cut-2 ambiguity witnesses. Not independent human review.",
+  "reproduce": "Run node experiments/convergence-001/run.cjs from checkout; compare with result.json. Then review theorem and assumptions in https://github.com/the-static-collective/TESLA/blob/genesis/fieldwork-001/experiments/convergence-001/README.md.",
+  "limits": "Exponential enumeration; exact integer inputs only in tested fixtures; one anchored state, static comparable observations, no noise, independent edge-level faults; no correlated sensor/node failure or unknown delays. No empirical engineering or clock synchronization result. Tag overlap is not applicability proof.",
+  "rights": "Original experimental code and generated synthetic fixtures contributed for review in TESLA; public redistribution terms require owner confirmation.",
+  "version": "1"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "fieldwork.capability.v1",
+  "id": "kairos-deadline-policy-003",
+  "created": "2026-11-30T00:00:00Z",
+  "title": "Causal deadline-aware observation policy",
+  "author": "FIELDWORK assistant experiment",
+  "version": "1",
+  "scope": "Finite known deterministic-transition history ensemble; exact scalar reads, trusted endpoint revealed at end, known horizon. Select receipt channels from prior observations before current values are observed.",
+  "tags": [
+    "calculation",
+    "simulation",
+    "memory",
+    "provenance",
+    "replication"
+  ],
+  "method": "For each pair of legal histories sharing an endpoint, compute the last interior cut where they disagree. Maintain candidate histories consistent with earlier receipts. At each cut choose a minimum-cardinality channel subset hitting all unresolved pairs whose distinguishing deadline is now; break ties by minimizing sum of squared resulting group sizes. Partition after reading actual values. At final cut filter by trusted endpoint.",
+  "evidence": "https://github.com/the-static-collective/TESLA/blob/genesis/fieldwork-001/experiments/convergence-003/result.json — exhaustive causal replay of 1744 histories across three synthetic fixtures; 9, 12, 15 read fixed deadline baselines vs adaptive means 6.076923, 8.661157, 10.332180. Fixed lower bounds 5,10,12; latter two establish strict average saving over any fixed schedule under declared cost model.",
+  "reproduce": "Run node experiments/convergence-003/run.cjs from checkout and compare with result.json; review README.md for invariant and limits.",
+  "limits": "Noiseless exact observations only; no unknown transition law, uncertain endpoint, adaptive sensor errors or correlated outage. Exponential history and pair enumeration. Mean uses uniform weighting of legal trajectories; scalar reads not storage bits, compute, timestamps or hardware cost. No claim of globally optimal adaptive policy or authenticated historical truth.",
+  "rights": "Original synthetic artifacts contributed for repository owner review; public redistribution terms require owner confirmation."
+}

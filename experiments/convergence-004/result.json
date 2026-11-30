@@ -1,0 +1,581 @@
+{
+  "schema": "fieldwork.kairos-004.v1",
+  "status": "FINITE_SYNTHETIC_SINGLE_SCALAR_FAULT",
+  "assumptions": "Known finite wear-transition model, trusted exact final state at horizon, at most one arbitrary replacement of a selected scalar receipt, no repeated reads. Choose mask before observing current values. Counts include all legal histories and all feasible transcript branches, representing a value outside all current candidates' predicted values by -1; these values induce identical candidate updates. Mean clean reads uniform across histories, mean corrupted transcript classes is not a probability model. No claim for whole sensor failure, untrusted endpoint, multiple errors, model misspecification or real-world deployment.",
+  "fixtures": [
+    {
+      "name": "diamond",
+      "base": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          4,
+          3
+        ],
+        [
+          2,
+          4,
+          1
+        ]
+      ],
+      "horizon": 6,
+      "histories": 104,
+      "endpoints": 6,
+      "pairs": 1420,
+      "fullMinDistance": 4,
+      "fullReads": 25,
+      "fixedUniform": {
+        "channels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "reads": 20
+      },
+      "fixedAnyScheduleLowerBound": 15,
+      "policy": {
+        "nodes": 951,
+        "zeroReadNodes": 424,
+        "terminalTranscriptClasses": 1464,
+        "viabilityChecks": 12744,
+        "clean": {
+          "cases": 104,
+          "mean": 13.807692307692308,
+          "min": 10,
+          "max": 17
+        },
+        "oneError": {
+          "historyTranscriptClasses": 2968,
+          "mean": 11.415094339622641,
+          "min": 5,
+          "max": 17
+        },
+        "maxCost": 17,
+        "allLegalTerminalClassesUnique": true,
+        "sample": {
+          "trueRoute": [
+            0,
+            1,
+            0,
+            1,
+            2,
+            0
+          ],
+          "endpoint": [
+            4,
+            3,
+            2,
+            3,
+            1
+          ],
+          "trace": [
+            {
+              "t": 1,
+              "channels": [
+                0,
+                1,
+                2
+              ],
+              "receipt": [
+                1,
+                1,
+                0
+              ],
+              "possible": 52,
+              "clean": 32,
+              "doubt": 20,
+              "criticalPatterns": 1
+            },
+            {
+              "t": 2,
+              "channels": [
+                0,
+                1,
+                4
+              ],
+              "receipt": [
+                1,
+                1,
+                0
+              ],
+              "possible": 32,
+              "clean": 32,
+              "doubt": 0,
+              "criticalPatterns": 3
+            },
+            {
+              "t": 3,
+              "channels": [
+                0,
+                1,
+                2
+              ],
+              "receipt": [
+                2,
+                2,
+                1
+              ],
+              "possible": 16,
+              "clean": 8,
+              "doubt": 8,
+              "criticalPatterns": 1
+            },
+            {
+              "t": 4,
+              "channels": [
+                0,
+                1,
+                4
+              ],
+              "receipt": [
+                2,
+                2,
+                0
+              ],
+              "possible": 8,
+              "clean": 8,
+              "doubt": 0,
+              "criticalPatterns": 3
+            },
+            {
+              "t": 5,
+              "channels": [
+                0,
+                1,
+                2
+              ],
+              "receipt": [
+                3,
+                3,
+                2
+              ],
+              "possible": 4,
+              "clean": 1,
+              "doubt": 3,
+              "criticalPatterns": 1
+            }
+          ],
+          "terminalCandidatesBeforeEndpoint": 4,
+          "remainingForEndpoint": 1
+        }
+      }
+    },
+    {
+      "name": "diamond+bypass",
+      "base": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "paths": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          3,
+          5,
+          2
+        ]
+      ],
+      "horizon": 6,
+      "histories": 484,
+      "endpoints": 14,
+      "pairs": 9450,
+      "fullMinDistance": 3,
+      "fullReads": 30,
+      "fixedUniform": {
+        "channels": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "reads": 25
+      },
+      "fixedAnyScheduleLowerBound": 25,
+      "policy": {
+        "nodes": 3850,
+        "zeroReadNodes": 642,
+        "terminalTranscriptClasses": 7088,
+        "viabilityChecks": 92639,
+        "clean": {
+          "cases": 484,
+          "mean": 20.56611570247934,
+          "min": 13,
+          "max": 25
+        },
+        "oneError": {
+          "historyTranscriptClasses": 19938,
+          "mean": 16.183418597652725,
+          "min": 8,
+          "max": 25
+        },
+        "maxCost": 25,
+        "allLegalTerminalClassesUnique": true,
+        "sample": {
+          "trueRoute": [
+            0,
+            0,
+            1,
+            2,
+            0,
+            0
+          ],
+          "endpoint": [
+            4,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "trace": [
+            {
+              "t": 1,
+              "channels": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "receipt": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "possible": 236,
+              "clean": 236,
+              "doubt": 0,
+              "criticalPatterns": 5
+            },
+            {
+              "t": 2,
+              "channels": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "receipt": [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              "possible": 70,
+              "clean": 70,
+              "doubt": 0,
+              "criticalPatterns": 5
+            },
+            {
+              "t": 3,
+              "channels": [
+                1,
+                2,
+                3
+              ],
+              "receipt": [
+                1,
+                1,
+                0
+              ],
+              "possible": 35,
+              "clean": 15,
+              "doubt": 20,
+              "criticalPatterns": 1
+            },
+            {
+              "t": 4,
+              "channels": [
+                2,
+                3,
+                5
+              ],
+              "receipt": [
+                1,
+                1,
+                0
+              ],
+              "possible": 15,
+              "clean": 15,
+              "doubt": 0,
+              "criticalPatterns": 6
+            },
+            {
+              "t": 5,
+              "channels": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "receipt": [
+                2,
+                1,
+                1,
+                1,
+                1
+              ],
+              "possible": 5,
+              "clean": 0,
+              "doubt": 5,
+              "criticalPatterns": 5
+            }
+          ],
+          "terminalCandidatesBeforeEndpoint": 5,
+          "remainingForEndpoint": 1
+        }
+      }
+    },
+    {
+      "name": "bypass longer horizon",
+      "base": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "paths": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          3,
+          5,
+          2
+        ]
+      ],
+      "horizon": 7,
+      "histories": 1156,
+      "endpoints": 14,
+      "pairs": 60578,
+      "fullMinDistance": 3,
+      "fullReads": 36,
+      "fixedUniform": {
+        "channels": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "reads": 30
+      },
+      "fixedAnyScheduleLowerBound": 30,
+      "policy": {
+        "nodes": 10938,
+        "zeroReadNodes": 2585,
+        "terminalTranscriptClasses": 20641,
+        "viabilityChecks": 626726,
+        "clean": {
+          "cases": 1156,
+          "mean": 24.41522491349481,
+          "min": 16,
+          "max": 30
+        },
+        "oneError": {
+          "historyTranscriptClasses": 56524,
+          "mean": 18.957009411931214,
+          "min": 9,
+          "max": 30
+        },
+        "maxCost": 30,
+        "allLegalTerminalClassesUnique": true,
+        "sample": {
+          "trueRoute": [
+            0,
+            0,
+            1,
+            2,
+            0,
+            0,
+            1
+          ],
+          "endpoint": [
+            4,
+            2,
+            2,
+            1,
+            1,
+            0
+          ],
+          "trace": [
+            {
+              "t": 1,
+              "channels": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "receipt": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "possible": 564,
+              "clean": 564,
+              "doubt": 0,
+              "criticalPatterns": 5
+            },
+            {
+              "t": 2,
+              "channels": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "receipt": [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              "possible": 176,
+              "clean": 176,
+              "doubt": 0,
+              "criticalPatterns": 5
+            },
+            {
+              "t": 3,
+              "channels": [
+                1,
+                2,
+                3
+              ],
+              "receipt": [
+                1,
+                1,
+                0
+              ],
+              "possible": 88,
+              "clean": 38,
+              "doubt": 50,
+              "criticalPatterns": 1
+            },
+            {
+              "t": 4,
+              "channels": [
+                2,
+                3,
+                5
+              ],
+              "receipt": [
+                1,
+                1,
+                0
+              ],
+              "possible": 38,
+              "clean": 38,
+              "doubt": 0,
+              "criticalPatterns": 6
+            },
+            {
+              "t": 5,
+              "channels": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "receipt": [
+                3,
+                1,
+                1,
+                1,
+                1
+              ],
+              "possible": 16,
+              "clean": 16,
+              "doubt": 0,
+              "criticalPatterns": 5
+            },
+            {
+              "t": 6,
+              "channels": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "receipt": [
+                3,
+                1,
+                1,
+                1,
+                1
+              ],
+              "possible": 4,
+              "clean": 0,
+              "doubt": 4,
+              "criticalPatterns": 5
+            }
+          ],
+          "terminalCandidatesBeforeEndpoint": 4,
+          "remainingForEndpoint": 1
+        }
+      }
+    }
+  ]
+}

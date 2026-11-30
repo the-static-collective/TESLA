@@ -1,0 +1,136 @@
+{
+  "schema": "fieldwork.collection.v1",
+  "id": "grebennikov",
+  "sourceOwner": "https://github.com/the-static-collective/national-treasure",
+  "sourceBlob": "876adc3418ee97fb2b74c3dac214ccbc174f4d12",
+  "status": "unreplicated historical claims and independent ordinary-mechanics hypotheses",
+  "sources": [
+    {
+      "id": "GRB-1984-A",
+      "year": 1984,
+      "title": "О физико-биологических свойствах гнездовий пчёл-опылителей",
+      "detail": "Сибирский вестник сельскохозяйственной науки, №3, pp.111–113. Author's reported bee-nest observations.",
+      "status": "Historical publication mirror; independent custody pending",
+      "url": "https://ogvsg.narod.ru/library/publications_vsg_s84/o_fiziko_bsgpo_svsn_1984_n3.html"
+    },
+    {
+      "id": "GRB-1984-B",
+      "year": 1984,
+      "title": "Секрет гнездовий одиночных пчел",
+      "detail": "Пчеловодство, №12, pp.28–29. Author's reported biological experiments.",
+      "status": "Historical publication mirror; independent custody pending",
+      "url": "https://www.ogvsg.narod.ru/library/publications_vsg_s84/sekret_gnezdovij_op_p_1984_n12.html"
+    },
+    {
+      "id": "GRB-1984-C",
+      "year": 1984,
+      "title": "Секрет пчелиного гнезда",
+      "detail": "Техника — Молодёжи, №6, pp.39–41.",
+      "status": "Historical magazine mirror",
+      "url": "https://oaum-ozon.narod.ru/library/publications_vsg_s84/sekret_pchelinogo_g_tm_1984_n6.html"
+    },
+    {
+      "id": "GRB-1985-A",
+      "year": 1985,
+      "title": "Reported priority certificate №32-ОТ-11170",
+      "detail": "Grebennikov and Zolotarev; 3 September 1985. Prior research reports photocopies. Issuer, provenance and scope require verification; not a patent or performance proof.",
+      "status": "HELD — prior lead only",
+      "url": null
+    },
+    {
+      "id": "GRB-1988-A",
+      "year": 1988,
+      "title": "Непериодические быстропротекающие явления в окружающей среде",
+      "detail": "Tomsk proceedings, Part III, 230 pp. + illustration leaves. RSL bibliographic anchor.",
+      "status": "Institutional catalog; article pages not acquired",
+      "url": "https://search.rsl.ru/ru/record/01001424708"
+    },
+    {
+      "id": "GRB-1988-B",
+      "year": 1988,
+      "title": "Воздействие периодических пространственных структур на живые системы",
+      "detail": "Grebennikov, Tomsk proceedings Part III, pp.70–71.",
+      "status": "Historical article mirror; compare with institutional scan",
+      "url": "https://www.ogvsg.narod.ru/library/publications_1983_1991/vozdeystvie-struktur-na-zhivie-systemy-nbyos-1988.html"
+    },
+    {
+      "id": "GRB-1988-C",
+      "year": 1988,
+      "title": "Теория полевого излучения многополостных структур",
+      "detail": "Grebennikov and Zolotarev; Tomsk Part III; article lead, exact pages to reconcile.",
+      "status": "Secondary pointer; primary pages pending",
+      "url": "https://www.veinik.ru/science/experiment/article/482.html"
+    },
+    {
+      "id": "GRB-1997-A",
+      "year": 1997,
+      "title": "Мой мир (о насекомых) / My World",
+      "detail": "Советская Сибирь. Author's retrospective claims including CSE and alleged flying platform.",
+      "status": "Institutional catalog; claims unreplicated",
+      "url": "https://search.rsl.ru/ru/record/01005110705"
+    },
+    {
+      "id": "GRB-1997-B",
+      "year": 1997,
+      "title": "My World — Chapter V, Flight",
+      "detail": "Russian reading mirror; compare with the original edition.",
+      "status": "Reading mirror; not independent corroboration",
+      "url": "https://ogvsg.narod.ru/library/grebennikov_books/moy_mir_1997/grebennikov-moy-mir-1997-p189.html"
+    },
+    {
+      "id": "GRB-BIO-1997",
+      "year": 1997,
+      "title": "Bumblebee flight muscle: parameters affecting power output",
+      "detail": "Josephson, J Exp Biol 200, 1227–1239. Ordinary oscillatory muscle mechanics.",
+      "status": "Neighboring peer-reviewed biology; not CSE evidence",
+      "url": "https://doi.org/10.1242/jeb.200.8.1227"
+    },
+    {
+      "id": "GRB-BIO-2011",
+      "year": 2011,
+      "title": "Structure, function and evolution of insect flight muscle",
+      "detail": "Iwamoto, Biophysics 7, 21–28.",
+      "status": "Neighboring peer-reviewed biology",
+      "url": "https://doi.org/10.2142/biophysics.7.21"
+    },
+    {
+      "id": "GRB-BIO-2023",
+      "year": 2023,
+      "title": "Experimental studies suggest differences in the distribution of thorax elasticity",
+      "detail": "Casey, Heveran and Jankauski, J R Soc Interface 20, 20230029.",
+      "status": "Neighboring peer-reviewed mechanics",
+      "url": "https://doi.org/10.1098/rsif.2023.0029"
+    },
+    {
+      "id": "GRB-NT-001",
+      "year": 2026,
+      "title": "National Treasure — Grebennikov cavity structures / insect flight",
+      "detail": "Owning research thread, pinned blob 876adc3418ee97fb2b74c3dac214ccbc174f4d12. Live speculative thread.",
+      "status": "Internal source-linked synthesis",
+      "url": "https://github.com/the-static-collective/national-treasure/blob/577a8b25/threads/grebennikov.md"
+    },
+    {
+      "id": "GRB-NT-049",
+      "year": 2026,
+      "title": "Mutated Mathal Model — hostile bounty board",
+      "detail": "National Treasure PR #49, landed; cross-case comparison, not common-force evidence.",
+      "status": "Internal hypothesis formation trace",
+      "url": "https://github.com/the-static-collective/national-treasure/pull/49"
+    }
+  ],
+  "template": {
+    "schema": "fieldwork.notebook.v1",
+    "records": [
+      {
+        "id": "grb-cavity-coupling-001-proposal",
+        "created": "2026-11-29T00:00:00Z",
+        "title": "GRB-001 — Passive cavity geometry and acoustic response",
+        "source": "GRB-NT-001; GRB-BIO-1997; GRB-BIO-2023; GRB-1984-A (historical claim only)",
+        "claim": "At matched external dimensions, material and approximately matched mass, repeated or graded cavity geometries alter the measured acoustic transfer response relative to a solid and randomized control. Null: differences are within calibrated repeatability. Not an antigravity test.",
+        "method": "Use inert cardboard/paper coupons: regular straight cavities, irregular cavities, graded cavities, solid control. Record dimensions, material, mass, open/sealed state; report unmatched mass or stiffness as confounders. Use quiet low-level speaker excitation and fixed microphone positions; measure source reference and received level across a predeclared sweep. Randomize specimen order, repeat at least 3 runs, include empty fixture baseline and flip/seal controls. Record room noise, temperature, position, frequency Hz, level dB and instrument repeatability. Prefer separate days/operators for replication. No flying platform, live insect, high voltage or strong magnet necessary.",
+        "obs": "",
+        "state": "proposed"
+      }
+    ]
+  }
+}

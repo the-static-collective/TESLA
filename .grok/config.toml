@@ -1,0 +1,6 @@
+# Public-read configuration only. No bearer token committed or required for public read.
+# For optional held submission, use the source-owned JAR;VIS instructions and
+# a separately issued seat in a locally controlled configuration.
+[mcp_servers.static_collective_commons]
+url = "https://kbhqacsdvjsstzyplqij.supabase.co/functions/v1/agent-commons-014/mcp"
+enabled = true

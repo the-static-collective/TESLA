@@ -1,0 +1,20 @@
+{
+  "schema": "fieldwork.capability.v1",
+  "id": "symbolic-operator-foundry-006",
+  "created": "2026-11-30T00:00:00Z",
+  "title": "Bounded symbolic residual synthesis and operator inheritance",
+  "author": "FIELDWORK assistant experiment",
+  "version": "1",
+  "scope": "Finite integer-polynomial grammar of four declared features, constants 0,1,2 and binary +,-,*; exact synthetic scalar residuals against known baseline; at most one mismatch allowed in each of discovery and validation. Minimum generated AST-node budget 5, with separately scoped macro inheritance experiment.",
+  "tags": [
+    "calculation",
+    "simulation",
+    "replication",
+    "hypothesis"
+  ],
+  "method": "Enumerate canonical polynomials by AST-node cost, deduplicate by coefficient maps independent of observations. Fit smallest expressions within mismatch budget, HOLD unless unique, freeze and check disjoint validation, later horizon and alternative network. Reuse an explicitly selected held polynomial as a named leaf and record expanded primitive cost; retain prior outcomes.",
+  "evidence": "https://github.com/the-static-collective/TESLA/blob/genesis/fieldwork-001/experiments/convergence-006/result.json — 668 distinct expressions, 18 synthetic cases, six representable targets recovered clean and with one fixed corruption in each phase. Two outside grammar held; delayed alias passes initial tests then fails all 64 later probes. https://github.com/the-static-collective/TESLA/blob/genesis/fieldwork-001/experiments/convergence-006/inheritance.json — 3 formerly unreachable targets supported using held xy macro; threshold remains held.",
+  "reproduce": "node experiments/convergence-006/run.cjs; compare result.json. node experiments/convergence-006/inherit.cjs; compare inheritance.json. Read README.md.",
+  "limits": "Synthetic same-author cases; no independent blind review, arbitrary fault coverage, general symbolic regression, new fundamental arithmetic or real mechanism identification. Finite probe coverage, known baseline and fixed grammar. Macro budget is not equal expanded primitive or compute budget. Transfer shares hand-defined features and truth functions. No live donor execution.",
+  "rights": "Original synthetic artifacts contributed for repository owner review; redistribution terms require owner confirmation."
+}

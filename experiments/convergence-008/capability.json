@@ -1,0 +1,21 @@
+{
+  "schema": "fieldwork.capability.v1",
+  "id": "operator-relation-grammar-008",
+  "created": "2026-11-30T00:00:00Z",
+  "title": "Exact operator composition and information-preserving relation grammar",
+  "author": "FIELDWORK assistant experiment",
+  "version": "1",
+  "scope": "Six held dictionary polynomials lifted explicitly to z <- z+p(x,y,z,q); x,y,q remain fixed, x,y,z integers, q binary. Constant-slope affine-z maps; exact symbolic composition and state recoverability under this contract.",
+  "tags": [
+    "calculation",
+    "simulation",
+    "memory",
+    "provenance",
+    "replication"
+  ],
+  "method": "Canonicalize each map as a*z+b(x,y,q). Compose f then g via a_g*a_f and a_g*b_f+b_g; compare exact canonical maps. Classify injectivity and image constraints by slope. Breadth-first enumerate compositions up to five operations with and without semantic deduplication; verify equal reachable maps and shortest word lengths.",
+  "evidence": "https://github.com/the-static-collective/TESLA/blob/genesis/fieldwork-001/experiments/convergence-008/result.json — 15 distinct pairs, 6 commute, 9 noncommute with explicit witnesses; 10500 sample composition checks and 1250 inverse round trips; 1261 reachable maps including identity, 2340 vs 9330 generation attempts, 6/12 vs 5/12 targets within 1000 attempts.",
+  "reproduce": "node experiments/convergence-008/run.cjs; compare result.json. Inspect dictionary/relations.json and dictionary/grammar.html. Read README.md.",
+  "limits": "Artificial lift is not inferred physical dynamics; equal final maps do not imply equal histories. Deduplication is valid only for state-map reachability under the fixed operator set and contract, not provenance or causal reconstruction. Finite word budget; integer inverses restricted to image. Generation attempts not wall time or total compute. Same-author synthetic tests; no independent review or native donor execution.",
+  "rights": "Original synthetic artifacts contributed for repository owner review; public redistribution terms require owner confirmation."
+}

@@ -1,0 +1,584 @@
+{
+  "schema": "fieldwork.convergence-009.v1",
+  "status": "FINITE_SYNTHETIC_WITNESS_ALGEBRA_HELD",
+  "contract": "Six affine state updates from 008; context x,y,q fixed and trusted, initial z one of 8 integers -4..3, exactly 5 operators, all sequences allowed, endpoint exact and trusted. Local receipt index is chosen at transition time from known time-layer predecessor fiber, without future actual states. Decode backwards from endpoint using time, context, deterministic fiber ordering and receipt bit length. Uniform histories for averages. Rank of known-word first overwrite uses full known prefix, not unknown-word decoding. No authentication or physical validation.",
+  "source": {
+    "path": "dictionary/relations.json",
+    "blob": "c4cb9c988feba418f3a7fcf8c3007a302d593600"
+  },
+  "fixtures": [
+    {
+      "context": {
+        "name": "nondegenerate",
+        "x": 2,
+        "y": 3,
+        "q": 1
+      },
+      "horizon": 5,
+      "initialStates": [
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "ops": [
+        {
+          "id": "SD-001@1",
+          "a": 1,
+          "b": 6
+        },
+        {
+          "id": "SD-002@1",
+          "a": 1,
+          "b": 8
+        },
+        {
+          "id": "SD-003@1",
+          "a": 0,
+          "b": 6
+        },
+        {
+          "id": "SD-004@1",
+          "a": 2,
+          "b": 4
+        },
+        {
+          "id": "SD-005@1",
+          "a": 1,
+          "b": 6
+        },
+        {
+          "id": "SD-006@1",
+          "a": 1,
+          "b": 7
+        }
+      ],
+      "words": 7776,
+      "histories": 62208,
+      "endpointCount": 121,
+      "layerStateCounts": [
+        8,
+        13,
+        24,
+        41,
+        71,
+        121
+      ],
+      "knownWord": {
+        "cases": 62208,
+        "zeroBits": 25000,
+        "threeBits": 37208,
+        "checks": 62208
+      },
+      "fullHistory": {
+        "localReceipt": {
+          "checks": 62208,
+          "sum": 884988,
+          "min": 0,
+          "max": 26,
+          "histogram": {
+            "0": 11,
+            "1": 10,
+            "2": 51,
+            "3": 55,
+            "4": 199,
+            "5": 229,
+            "6": 540,
+            "7": 566,
+            "8": 970,
+            "9": 1332,
+            "10": 3168,
+            "11": 4515,
+            "12": 5613,
+            "13": 7673,
+            "14": 7908,
+            "15": 8987,
+            "16": 6608,
+            "17": 4741,
+            "18": 3133,
+            "19": 2411,
+            "20": 1639,
+            "21": 876,
+            "22": 514,
+            "23": 263,
+            "24": 121,
+            "25": 62,
+            "26": 13
+          },
+          "parityChecks": 947196,
+          "mean": 14.226273148148149
+        },
+        "opcodeAndFirstOverwrite": {
+          "sum": 1044744,
+          "min": 15,
+          "max": 18,
+          "mean": 16.794367283950617
+        },
+        "offlineEndpointRankLowerBound": {
+          "maxEndpointFiber": 10368,
+          "fixedWidthWorstCase": 14,
+          "meanEndpointConditionalWidth": 11.05296746399177,
+          "conditionalEntropyUniform": 10.582178834484825,
+          "collision": {
+            "end": 6,
+            "count": 10368,
+            "witnesses": [
+              {
+                "initial": -4,
+                "word": [
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-003@1"
+                ],
+                "states": [
+                  -4,
+                  2,
+                  8,
+                  14,
+                  20,
+                  6
+                ],
+                "receipt": "00010110110010001",
+                "stateReceipt": "000"
+              },
+              {
+                "initial": -3,
+                "word": [
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-003@1"
+                ],
+                "states": [
+                  -3,
+                  3,
+                  9,
+                  15,
+                  21,
+                  6
+                ],
+                "receipt": "010110100010010",
+                "stateReceipt": "001"
+              }
+            ]
+          }
+        }
+      },
+      "dropWitness": {
+        "endpoint": 27,
+        "remaining": "010110101",
+        "first": {
+          "initial": -3,
+          "word": [
+            "SD-001@1",
+            "SD-001@1",
+            "SD-001@1",
+            "SD-001@1",
+            "SD-001@1"
+          ],
+          "receipt": "0101101010"
+        },
+        "second": {
+          "initial": -3,
+          "word": [
+            "SD-001@1",
+            "SD-001@1",
+            "SD-001@1",
+            "SD-001@1",
+            "SD-005@1"
+          ],
+          "receipt": "0101101011"
+        }
+      }
+    },
+    {
+      "context": {
+        "name": "degenerate",
+        "x": 0,
+        "y": 2,
+        "q": 0
+      },
+      "horizon": 5,
+      "initialStates": [
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "ops": [
+        {
+          "id": "SD-001@1",
+          "a": 1,
+          "b": 0
+        },
+        {
+          "id": "SD-002@1",
+          "a": 1,
+          "b": 0
+        },
+        {
+          "id": "SD-003@1",
+          "a": 0,
+          "b": 0
+        },
+        {
+          "id": "SD-004@1",
+          "a": 2,
+          "b": 0
+        },
+        {
+          "id": "SD-005@1",
+          "a": 1,
+          "b": 0
+        },
+        {
+          "id": "SD-006@1",
+          "a": 1,
+          "b": 1
+        }
+      ],
+      "words": 7776,
+      "histories": 62208,
+      "endpointCount": 84,
+      "layerStateCounts": [
+        8,
+        12,
+        20,
+        32,
+        52,
+        84
+      ],
+      "knownWord": {
+        "cases": 62208,
+        "zeroBits": 25000,
+        "threeBits": 37208,
+        "checks": 62208
+      },
+      "fullHistory": {
+        "localReceipt": {
+          "checks": 62208,
+          "sum": 1090281,
+          "min": 0,
+          "max": 26,
+          "histogram": {
+            "0": 24,
+            "1": 16,
+            "2": 36,
+            "3": 39,
+            "4": 82,
+            "5": 72,
+            "6": 331,
+            "7": 256,
+            "8": 568,
+            "9": 532,
+            "10": 2639,
+            "11": 3332,
+            "12": 4303,
+            "13": 5254,
+            "14": 5073,
+            "15": 4980,
+            "16": 2599,
+            "17": 2752,
+            "18": 3527,
+            "19": 2813,
+            "20": 1855,
+            "21": 3600,
+            "22": 3375,
+            "23": 1775,
+            "24": 3000,
+            "25": 1250,
+            "26": 8125
+          },
+          "parityChecks": 1152489,
+          "mean": 17.52637924382716
+        },
+        "opcodeAndFirstOverwrite": {
+          "sum": 1044744,
+          "min": 15,
+          "max": 18,
+          "mean": 16.794367283950617
+        },
+        "offlineEndpointRankLowerBound": {
+          "maxEndpointFiber": 29436,
+          "fixedWidthWorstCase": 15,
+          "meanEndpointConditionalWidth": 13.207786779835391,
+          "conditionalEntropyUniform": 12.81742626786037,
+          "collision": {
+            "end": 0,
+            "count": 29436,
+            "witnesses": [
+              {
+                "initial": 0,
+                "word": [
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-001@1"
+                ],
+                "states": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "receipt": "01010011101011010001011011",
+                "stateReceipt": ""
+              },
+              {
+                "initial": 0,
+                "word": [
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-002@1"
+                ],
+                "states": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "receipt": "01010011101011010001011100",
+                "stateReceipt": ""
+              }
+            ]
+          }
+        }
+      },
+      "dropWitness": {
+        "endpoint": 2,
+        "remaining": "01001001001001",
+        "first": {
+          "initial": 2,
+          "word": [
+            "SD-001@1",
+            "SD-001@1",
+            "SD-001@1",
+            "SD-001@1",
+            "SD-001@1"
+          ],
+          "receipt": "010010010010010"
+        },
+        "second": {
+          "initial": 2,
+          "word": [
+            "SD-001@1",
+            "SD-001@1",
+            "SD-001@1",
+            "SD-001@1",
+            "SD-002@1"
+          ],
+          "receipt": "010010010010011"
+        }
+      }
+    },
+    {
+      "context": {
+        "name": "signed context transfer",
+        "x": 1,
+        "y": -2,
+        "q": 0
+      },
+      "horizon": 5,
+      "initialStates": [
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "ops": [
+        {
+          "id": "SD-001@1",
+          "a": 1,
+          "b": -2
+        },
+        {
+          "id": "SD-002@1",
+          "a": 1,
+          "b": -1
+        },
+        {
+          "id": "SD-003@1",
+          "a": 0,
+          "b": -2
+        },
+        {
+          "id": "SD-004@1",
+          "a": 2,
+          "b": 1
+        },
+        {
+          "id": "SD-005@1",
+          "a": 1,
+          "b": 0
+        },
+        {
+          "id": "SD-006@1",
+          "a": 1,
+          "b": -1
+        }
+      ],
+      "words": 7776,
+      "histories": 62208,
+      "endpointCount": 89,
+      "layerStateCounts": [
+        8,
+        13,
+        21,
+        34,
+        55,
+        89
+      ],
+      "knownWord": {
+        "cases": 62208,
+        "zeroBits": 25000,
+        "threeBits": 37208,
+        "checks": 62208
+      },
+      "fullHistory": {
+        "localReceipt": {
+          "checks": 62208,
+          "sum": 972537,
+          "min": 0,
+          "max": 26,
+          "histogram": {
+            "0": 4,
+            "1": 24,
+            "2": 40,
+            "3": 68,
+            "4": 122,
+            "5": 139,
+            "6": 281,
+            "7": 340,
+            "8": 557,
+            "9": 885,
+            "10": 1390,
+            "11": 2282,
+            "12": 3965,
+            "13": 5806,
+            "14": 7047,
+            "15": 7720,
+            "16": 7571,
+            "17": 6567,
+            "18": 5174,
+            "19": 3990,
+            "20": 3022,
+            "21": 2046,
+            "22": 1362,
+            "23": 974,
+            "24": 440,
+            "25": 200,
+            "26": 192
+          },
+          "parityChecks": 1034745,
+          "mean": 15.633632330246913
+        },
+        "opcodeAndFirstOverwrite": {
+          "sum": 1044744,
+          "min": 15,
+          "max": 18,
+          "mean": 16.794367283950617
+        },
+        "offlineEndpointRankLowerBound": {
+          "maxEndpointFiber": 13700,
+          "fixedWidthWorstCase": 14,
+          "meanEndpointConditionalWidth": 12.523083847736626,
+          "conditionalEntropyUniform": 12.056100327832047,
+          "collision": {
+            "end": -2,
+            "count": 13700,
+            "witnesses": [
+              {
+                "initial": -4,
+                "word": [
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-003@1"
+                ],
+                "states": [
+                  -4,
+                  -6,
+                  -8,
+                  -10,
+                  -12,
+                  -2
+                ],
+                "receipt": "101011010001",
+                "stateReceipt": "000"
+              },
+              {
+                "initial": -3,
+                "word": [
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-001@1",
+                  "SD-003@1"
+                ],
+                "states": [
+                  -3,
+                  -5,
+                  -7,
+                  -9,
+                  -11,
+                  -2
+                ],
+                "receipt": "10011011011010010",
+                "stateReceipt": "001"
+              }
+            ]
+          }
+        }
+      },
+      "dropWitness": {
+        "endpoint": -3,
+        "remaining": "101000100001",
+        "first": {
+          "initial": -4,
+          "word": [
+            "SD-001@1",
+            "SD-001@1",
+            "SD-001@1",
+            "SD-003@1",
+            "SD-004@1"
+          ],
+          "receipt": "1010001000010"
+        },
+        "second": {
+          "initial": -4,
+          "word": [
+            "SD-001@1",
+            "SD-001@1",
+            "SD-001@1",
+            "SD-003@1",
+            "SD-006@1"
+          ],
+          "receipt": "1010001000011"
+        }
+      }
+    }
+  ]
+}

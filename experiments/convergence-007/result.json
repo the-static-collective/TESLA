@@ -1,0 +1,1004 @@
+{
+  "schema": "fieldwork.convergence-007.v1",
+  "status": "EXPLORATORY_HELD_DICTIONARY",
+  "budget": {
+    "representationNodes": 5,
+    "generationAttempts": 4000,
+    "selection": "choose <=2 macros using development coverage at 4000 attempts, then full coverage, fewer macros, fewer total attempts, deterministic index order"
+  },
+  "dictionary": [
+    {
+      "schema": "fieldwork.operator.v1",
+      "id": "SD-001",
+      "version": 1,
+      "name": "bilinear coupling",
+      "expression": "(x*y)",
+      "polynomial": [
+        [
+          "1,1,0,0",
+          1
+        ]
+      ],
+      "primitiveNodes": 3,
+      "inputs": [
+        "x",
+        "y",
+        "z",
+        "q"
+      ],
+      "domain": "integer synthetic residual features; mathematical polynomial, not physical causal identification",
+      "source": {
+        "path": "experiments/convergence-006/result.json",
+        "blob": "1b5934f1e6b83f94ca3b8ccce7b22ab4f20c25cf",
+        "case": "bilinear coupling"
+      },
+      "dependencies": [],
+      "state": "HELD",
+      "limits": "Same-investigator synthetic evidence; not independently admitted. Offset origin not identifiable from residual alone."
+    },
+    {
+      "schema": "fieldwork.operator.v1",
+      "id": "SD-002",
+      "version": 1,
+      "name": "compound gain",
+      "expression": "(x+(x*y))",
+      "polynomial": [
+        [
+          "1,0,0,0",
+          1
+        ],
+        [
+          "1,1,0,0",
+          1
+        ]
+      ],
+      "primitiveNodes": 5,
+      "inputs": [
+        "x",
+        "y",
+        "z",
+        "q"
+      ],
+      "domain": "integer synthetic residual features; mathematical polynomial, not physical causal identification",
+      "source": {
+        "path": "experiments/convergence-006/result.json",
+        "blob": "1b5934f1e6b83f94ca3b8ccce7b22ab4f20c25cf",
+        "case": "compound gain"
+      },
+      "dependencies": [],
+      "state": "HELD",
+      "limits": "Same-investigator synthetic evidence; not independently admitted. Offset origin not identifiable from residual alone."
+    },
+    {
+      "schema": "fieldwork.operator.v1",
+      "id": "SD-003",
+      "version": 1,
+      "name": "signed residual",
+      "expression": "((x*y)-z)",
+      "polynomial": [
+        [
+          "0,0,1,0",
+          -1
+        ],
+        [
+          "1,1,0,0",
+          1
+        ]
+      ],
+      "primitiveNodes": 5,
+      "inputs": [
+        "x",
+        "y",
+        "z",
+        "q"
+      ],
+      "domain": "integer synthetic residual features; mathematical polynomial, not physical causal identification",
+      "source": {
+        "path": "experiments/convergence-006/result.json",
+        "blob": "1b5934f1e6b83f94ca3b8ccce7b22ab4f20c25cf",
+        "case": "signed residual"
+      },
+      "dependencies": [],
+      "state": "HELD",
+      "limits": "Same-investigator synthetic evidence; not independently admitted. Offset origin not identifiable from residual alone."
+    },
+    {
+      "schema": "fieldwork.operator.v1",
+      "id": "SD-004",
+      "version": 1,
+      "name": "quadratic feedback",
+      "expression": "(z+(x*x))",
+      "polynomial": [
+        [
+          "0,0,1,0",
+          1
+        ],
+        [
+          "2,0,0,0",
+          1
+        ]
+      ],
+      "primitiveNodes": 5,
+      "inputs": [
+        "x",
+        "y",
+        "z",
+        "q"
+      ],
+      "domain": "integer synthetic residual features; mathematical polynomial, not physical causal identification",
+      "source": {
+        "path": "experiments/convergence-006/result.json",
+        "blob": "1b5934f1e6b83f94ca3b8ccce7b22ab4f20c25cf",
+        "case": "quadratic feedback"
+      },
+      "dependencies": [],
+      "state": "HELD",
+      "limits": "Same-investigator synthetic evidence; not independently admitted. Offset origin not identifiable from residual alone."
+    },
+    {
+      "schema": "fieldwork.operator.v1",
+      "id": "SD-005",
+      "version": 1,
+      "name": "conditional route coupling",
+      "expression": "(x*(y*q))",
+      "polynomial": [
+        [
+          "1,1,0,1",
+          1
+        ]
+      ],
+      "primitiveNodes": 5,
+      "inputs": [
+        "x",
+        "y",
+        "z",
+        "q"
+      ],
+      "domain": "integer synthetic residual features; mathematical polynomial, not physical causal identification",
+      "source": {
+        "path": "experiments/convergence-006/result.json",
+        "blob": "1b5934f1e6b83f94ca3b8ccce7b22ab4f20c25cf",
+        "case": "conditional route coupling"
+      },
+      "dependencies": [],
+      "state": "HELD",
+      "limits": "Same-investigator synthetic evidence; not independently admitted. Offset origin not identifiable from residual alone."
+    },
+    {
+      "schema": "fieldwork.operator.v1",
+      "id": "SD-006",
+      "version": 1,
+      "name": "unmodeled sensor offset or physical offset",
+      "expression": "(1+(x*y))",
+      "polynomial": [
+        [
+          "0,0,0,0",
+          1
+        ],
+        [
+          "1,1,0,0",
+          1
+        ]
+      ],
+      "primitiveNodes": 5,
+      "inputs": [
+        "x",
+        "y",
+        "z",
+        "q"
+      ],
+      "domain": "integer synthetic residual features; mathematical polynomial, not physical causal identification",
+      "source": {
+        "path": "experiments/convergence-006/result.json",
+        "blob": "1b5934f1e6b83f94ca3b8ccce7b22ab4f20c25cf",
+        "case": "unmodeled sensor offset or physical offset"
+      },
+      "dependencies": [],
+      "state": "HELD",
+      "limits": "Same-investigator synthetic evidence; not independently admitted. Offset origin not identifiable from residual alone."
+    }
+  ],
+  "equivalence": [
+    {
+      "id": "SD-001",
+      "canonical": "[[\"1,1,0,0\",1]]",
+      "unique": true
+    },
+    {
+      "id": "SD-002",
+      "canonical": "[[\"1,0,0,0\",1],[\"1,1,0,0\",1]]",
+      "unique": true
+    },
+    {
+      "id": "SD-003",
+      "canonical": "[[\"0,0,1,0\",-1],[\"1,1,0,0\",1]]",
+      "unique": true
+    },
+    {
+      "id": "SD-004",
+      "canonical": "[[\"0,0,1,0\",1],[\"2,0,0,0\",1]]",
+      "unique": true
+    },
+    {
+      "id": "SD-005",
+      "canonical": "[[\"1,1,0,1\",1]]",
+      "unique": true
+    },
+    {
+      "id": "SD-006",
+      "canonical": "[[\"0,0,0,0\",1],[\"1,1,0,0\",1]]",
+      "unique": true
+    }
+  ],
+  "developmentSelection": [
+    {
+      "indices": [
+        0,
+        3
+      ],
+      "dev": 7,
+      "reachable": 7,
+      "attempts": 6516
+    },
+    {
+      "indices": [
+        0,
+        2
+      ],
+      "dev": 6,
+      "reachable": 6,
+      "attempts": 6300
+    },
+    {
+      "indices": [
+        0
+      ],
+      "dev": 5,
+      "reachable": 5,
+      "attempts": 4424
+    },
+    {
+      "indices": [
+        0,
+        5
+      ],
+      "dev": 5,
+      "reachable": 5,
+      "attempts": 6138
+    },
+    {
+      "indices": [
+        0,
+        1
+      ],
+      "dev": 5,
+      "reachable": 5,
+      "attempts": 6300
+    },
+    {
+      "indices": [
+        0,
+        4
+      ],
+      "dev": 5,
+      "reachable": 5,
+      "attempts": 6516
+    },
+    {
+      "indices": [
+        1,
+        3
+      ],
+      "dev": 5,
+      "reachable": 5,
+      "attempts": 6516
+    },
+    {
+      "indices": [
+        2,
+        3
+      ],
+      "dev": 5,
+      "reachable": 5,
+      "attempts": 6516
+    },
+    {
+      "indices": [
+        3
+      ],
+      "dev": 4,
+      "reachable": 4,
+      "attempts": 4424
+    },
+    {
+      "indices": [
+        1,
+        2
+      ],
+      "dev": 4,
+      "reachable": 4,
+      "attempts": 6408
+    },
+    {
+      "indices": [
+        2,
+        5
+      ],
+      "dev": 4,
+      "reachable": 4,
+      "attempts": 6408
+    },
+    {
+      "indices": [
+        3,
+        5
+      ],
+      "dev": 4,
+      "reachable": 4,
+      "attempts": 6516
+    },
+    {
+      "indices": [
+        3,
+        4
+      ],
+      "dev": 4,
+      "reachable": 4,
+      "attempts": 6570
+    },
+    {
+      "indices": [
+        1
+      ],
+      "dev": 3,
+      "reachable": 3,
+      "attempts": 4424
+    },
+    {
+      "indices": [
+        2
+      ],
+      "dev": 3,
+      "reachable": 3,
+      "attempts": 4424
+    },
+    {
+      "indices": [
+        1,
+        5
+      ],
+      "dev": 3,
+      "reachable": 3,
+      "attempts": 6300
+    },
+    {
+      "indices": [
+        1,
+        4
+      ],
+      "dev": 3,
+      "reachable": 3,
+      "attempts": 6570
+    },
+    {
+      "indices": [
+        2,
+        4
+      ],
+      "dev": 3,
+      "reachable": 3,
+      "attempts": 6570
+    },
+    {
+      "indices": [],
+      "dev": 2,
+      "reachable": 2,
+      "attempts": 2842
+    },
+    {
+      "indices": [
+        5
+      ],
+      "dev": 2,
+      "reachable": 2,
+      "attempts": 4424
+    },
+    {
+      "indices": [
+        4
+      ],
+      "dev": 2,
+      "reachable": 2,
+      "attempts": 4472
+    },
+    {
+      "indices": [
+        4,
+        5
+      ],
+      "dev": 2,
+      "reachable": 2,
+      "attempts": 6516
+    }
+  ],
+  "regimes": [
+    {
+      "name": "primitives only",
+      "active": [],
+      "distinct": 668,
+      "attempts": 2842,
+      "development": {
+        "reachable": 2,
+        "withinBudget": 2,
+        "rows": [
+          {
+            "name": "square product",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "gain times product",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "product modulated",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "square quadratic",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "quadratic modulated",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "signed squared",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "simple sum",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(x+y)",
+            "nodes": 3,
+            "expandedNodes": 3,
+            "firstAttempt": 11
+          },
+          {
+            "name": "cube x",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(x*(x*x))",
+            "nodes": 5,
+            "expandedNodes": 5,
+            "firstAttempt": 160
+          }
+        ]
+      },
+      "challenge": {
+        "reachable": 2,
+        "withinBudget": 2,
+        "rows": [
+          {
+            "name": "product square plus repeats",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "product scaled",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "quadratic times product",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "quadratic squared plus y",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "quadratic doubled",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "signed product",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "conditional squared",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "offset squared",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "simple difference",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(x-y)",
+            "nodes": 3,
+            "expandedNodes": 3,
+            "firstAttempt": 12
+          },
+          {
+            "name": "repeat cube",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(z*(z*z))",
+            "nodes": 5,
+            "expandedNodes": 5,
+            "firstAttempt": 634
+          },
+          {
+            "name": "new fifth-degree target",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "all held operators",
+      "active": [
+        "SD-001",
+        "SD-002",
+        "SD-003",
+        "SD-004",
+        "SD-005",
+        "SD-006"
+      ],
+      "distinct": 5196,
+      "attempts": 19630,
+      "development": {
+        "reachable": 8,
+        "withinBudget": 6,
+        "rows": [
+          {
+            "name": "square product",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(SD-001*SD-001)",
+            "nodes": 3,
+            "expandedNodes": 7,
+            "firstAttempt": 310
+          },
+          {
+            "name": "gain times product",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(SD-001*SD-002)",
+            "nodes": 3,
+            "expandedNodes": 9,
+            "firstAttempt": 313
+          },
+          {
+            "name": "product modulated",
+            "reachable": true,
+            "withinAttemptBudget": false,
+            "expression": "(SD-001*(z+1))",
+            "nodes": 5,
+            "expandedNodes": 7,
+            "firstAttempt": 5875
+          },
+          {
+            "name": "square quadratic",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(SD-004*SD-004)",
+            "nodes": 3,
+            "expandedNodes": 11,
+            "firstAttempt": 436
+          },
+          {
+            "name": "quadratic modulated",
+            "reachable": true,
+            "withinAttemptBudget": false,
+            "expression": "(SD-004*(y+1))",
+            "nodes": 5,
+            "expandedNodes": 9,
+            "firstAttempt": 7993
+          },
+          {
+            "name": "signed squared",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(SD-003*SD-003)",
+            "nodes": 3,
+            "expandedNodes": 11,
+            "firstAttempt": 394
+          },
+          {
+            "name": "simple sum",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(x+y)",
+            "nodes": 3,
+            "expandedNodes": 3,
+            "firstAttempt": 17
+          },
+          {
+            "name": "cube x",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(x*(x*x))",
+            "nodes": 5,
+            "expandedNodes": 5,
+            "firstAttempt": 526
+          }
+        ]
+      },
+      "challenge": {
+        "reachable": 11,
+        "withinBudget": 10,
+        "rows": [
+          {
+            "name": "product square plus repeats",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(z+(SD-001*SD-001))",
+            "nodes": 5,
+            "expandedNodes": 9,
+            "firstAttempt": 2486
+          },
+          {
+            "name": "product scaled",
+            "reachable": true,
+            "withinAttemptBudget": false,
+            "expression": "(SD-001*(q+2))",
+            "nodes": 5,
+            "expandedNodes": 7,
+            "firstAttempt": 5959
+          },
+          {
+            "name": "quadratic times product",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(SD-001*SD-004)",
+            "nodes": 3,
+            "expandedNodes": 9,
+            "firstAttempt": 319
+          },
+          {
+            "name": "quadratic squared plus y",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(y+(SD-004*SD-004))",
+            "nodes": 5,
+            "expandedNodes": 13,
+            "firstAttempt": 1910
+          },
+          {
+            "name": "quadratic doubled",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(2*SD-004)",
+            "nodes": 3,
+            "expandedNodes": 7,
+            "firstAttempt": 280
+          },
+          {
+            "name": "signed product",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(SD-001*SD-003)",
+            "nodes": 3,
+            "expandedNodes": 9,
+            "firstAttempt": 316
+          },
+          {
+            "name": "conditional squared",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(SD-005*SD-005)",
+            "nodes": 3,
+            "expandedNodes": 11,
+            "firstAttempt": 478
+          },
+          {
+            "name": "offset squared",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(SD-006*SD-006)",
+            "nodes": 3,
+            "expandedNodes": 11,
+            "firstAttempt": 520
+          },
+          {
+            "name": "simple difference",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(x-y)",
+            "nodes": 3,
+            "expandedNodes": 3,
+            "firstAttempt": 18
+          },
+          {
+            "name": "repeat cube",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(z*(z*z))",
+            "nodes": 5,
+            "expandedNodes": 5,
+            "firstAttempt": 2188
+          },
+          {
+            "name": "new fifth-degree target",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(x*(SD-001*SD-001))",
+            "nodes": 5,
+            "expandedNodes": 9,
+            "firstAttempt": 1018
+          }
+        ]
+      }
+    },
+    {
+      "name": "development-selected vocabulary",
+      "active": [
+        "SD-001",
+        "SD-004"
+      ],
+      "distinct": 1629,
+      "attempts": 6516,
+      "development": {
+        "reachable": 7,
+        "withinBudget": 7,
+        "rows": [
+          {
+            "name": "square product",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(SD-001*SD-001)",
+            "nodes": 3,
+            "expandedNodes": 7,
+            "firstAttempt": 222
+          },
+          {
+            "name": "gain times product",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(SD-001*(x+SD-001))",
+            "nodes": 5,
+            "expandedNodes": 9,
+            "firstAttempt": 2733
+          },
+          {
+            "name": "product modulated",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(SD-001*(z+1))",
+            "nodes": 5,
+            "expandedNodes": 7,
+            "firstAttempt": 2829
+          },
+          {
+            "name": "square quadratic",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(SD-004*SD-004)",
+            "nodes": 3,
+            "expandedNodes": 11,
+            "firstAttempt": 252
+          },
+          {
+            "name": "quadratic modulated",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(SD-004*(y+1))",
+            "nodes": 5,
+            "expandedNodes": 9,
+            "firstAttempt": 3126
+          },
+          {
+            "name": "signed squared",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "simple sum",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(x+y)",
+            "nodes": 3,
+            "expandedNodes": 3,
+            "firstAttempt": 13
+          },
+          {
+            "name": "cube x",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(x*(x*x))",
+            "nodes": 5,
+            "expandedNodes": 5,
+            "firstAttempt": 258
+          }
+        ]
+      },
+      "challenge": {
+        "reachable": 9,
+        "withinBudget": 9,
+        "rows": [
+          {
+            "name": "product square plus repeats",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(z+(SD-001*SD-001))",
+            "nodes": 5,
+            "expandedNodes": 9,
+            "firstAttempt": 1264
+          },
+          {
+            "name": "product scaled",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(SD-001*(q+2))",
+            "nodes": 5,
+            "expandedNodes": 7,
+            "firstAttempt": 2880
+          },
+          {
+            "name": "quadratic times product",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(SD-001*SD-004)",
+            "nodes": 3,
+            "expandedNodes": 9,
+            "firstAttempt": 225
+          },
+          {
+            "name": "quadratic squared plus y",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(y+(SD-004*SD-004))",
+            "nodes": 5,
+            "expandedNodes": 13,
+            "firstAttempt": 946
+          },
+          {
+            "name": "quadratic doubled",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(2*SD-004)",
+            "nodes": 3,
+            "expandedNodes": 7,
+            "firstAttempt": 198
+          },
+          {
+            "name": "signed product",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(SD-001*(SD-001-z))",
+            "nodes": 5,
+            "expandedNodes": 9,
+            "firstAttempt": 2994
+          },
+          {
+            "name": "conditional squared",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "offset squared",
+            "reachable": false,
+            "withinAttemptBudget": false,
+            "expression": null,
+            "nodes": null,
+            "expandedNodes": null,
+            "firstAttempt": null
+          },
+          {
+            "name": "simple difference",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(x-y)",
+            "nodes": 3,
+            "expandedNodes": 3,
+            "firstAttempt": 14
+          },
+          {
+            "name": "repeat cube",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(z*(z*z))",
+            "nodes": 5,
+            "expandedNodes": 5,
+            "firstAttempt": 1077
+          },
+          {
+            "name": "new fifth-degree target",
+            "reachable": true,
+            "withinAttemptBudget": true,
+            "expression": "(x*(SD-001*SD-001))",
+            "nodes": 5,
+            "expandedNodes": 9,
+            "firstAttempt": 570
+          }
+        ]
+      }
+    }
+  ],
+  "limits": "Exact target polynomial reachability, not observation fitting. Workloads investigator-designed; challenge targets not used in subset ranking, but same-author and not blind. Count generation attempts (including duplicates), not runtime; all catalogs generated to completion and prefix budget scored by first attempt. Macro vs primitive budgets unequal. Fixed enumeration order matters. No admission or live donor invocation."
+}

@@ -1,0 +1,662 @@
+{
+  "schema": "fieldwork.kairos-003.v1",
+  "status": "FINITE_SYNTHETIC_NOISELESS",
+  "assumptions": "Known legal-history ensemble; exact noiseless reads; trusted endpoint revealed only after interior observations. At each cut choose mask before observing current values using only prior receipt-derived candidate set. All legal histories weighted equally for mean costs; channel reads counted, not bits or computation. No future actual route or actual endpoint supplied to policy. Full ensemble known prospectively. Fixed deadline schedule and lower bound compare arbitrary fixed time/channel selections; adaptive heuristic not proven globally optimal.",
+  "fixtures": [
+    {
+      "name": "diamond",
+      "base": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          4,
+          3
+        ],
+        [
+          2,
+          4,
+          1
+        ]
+      ],
+      "horizon": 6,
+      "histories": 104,
+      "endpoints": 6,
+      "sameEndpointPairs": 1420,
+      "allCounters": 25,
+      "priorFixedChannelCost": 10,
+      "fixedDeadlineSchedule": {
+        "channels": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "cost": 9,
+        "provenLowerBound": 5,
+        "optimal": false
+      },
+      "adaptive": {
+        "policyStates": 51,
+        "zeroReadStates": 20,
+        "recovered": 104,
+        "meanScalarReads": 6.076923076923077,
+        "min": 4,
+        "max": 7,
+        "histogram": {
+          "4": 12,
+          "5": 8,
+          "6": 44,
+          "7": 40
+        },
+        "cheapestExample": {
+          "route": [
+            2,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "trace": [
+            {
+              "t": 1,
+              "channels": [
+                0
+              ],
+              "value": "1",
+              "candidatesBefore": 104,
+              "candidatesAfter": 52,
+              "criticalPatterns": 1
+            },
+            {
+              "t": 2,
+              "channels": [
+                0,
+                4
+              ],
+              "value": "2,1",
+              "candidatesBefore": 52,
+              "candidatesAfter": 8,
+              "criticalPatterns": 3
+            },
+            {
+              "t": 3,
+              "channels": [],
+              "value": "",
+              "candidatesBefore": 8,
+              "candidatesAfter": 8,
+              "criticalPatterns": 0
+            },
+            {
+              "t": 4,
+              "channels": [
+                0
+              ],
+              "value": "3",
+              "candidatesBefore": 8,
+              "candidatesAfter": 3,
+              "criticalPatterns": 1
+            },
+            {
+              "t": 5,
+              "channels": [],
+              "value": "",
+              "candidatesBefore": 3,
+              "candidatesAfter": 3,
+              "criticalPatterns": 0
+            }
+          ]
+        },
+        "costliestExample": {
+          "route": [
+            1,
+            0,
+            3,
+            2,
+            1,
+            0
+          ],
+          "trace": [
+            {
+              "t": 1,
+              "channels": [
+                0
+              ],
+              "value": "0",
+              "candidatesBefore": 104,
+              "candidatesAfter": 52,
+              "criticalPatterns": 1
+            },
+            {
+              "t": 2,
+              "channels": [
+                0,
+                4
+              ],
+              "value": "1,0",
+              "candidatesBefore": 52,
+              "candidatesAfter": 32,
+              "criticalPatterns": 3
+            },
+            {
+              "t": 3,
+              "channels": [
+                0
+              ],
+              "value": "1",
+              "candidatesBefore": 32,
+              "candidatesAfter": 16,
+              "criticalPatterns": 1
+            },
+            {
+              "t": 4,
+              "channels": [
+                0,
+                4
+              ],
+              "value": "2,2",
+              "candidatesBefore": 16,
+              "candidatesAfter": 2,
+              "criticalPatterns": 3
+            },
+            {
+              "t": 5,
+              "channels": [
+                0
+              ],
+              "value": "2",
+              "candidatesBefore": 2,
+              "candidatesAfter": 1,
+              "criticalPatterns": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "diamond+bypass",
+      "base": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "paths": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          3,
+          5,
+          2
+        ]
+      ],
+      "horizon": 6,
+      "histories": 484,
+      "endpoints": 14,
+      "sameEndpointPairs": 9450,
+      "allCounters": 30,
+      "priorFixedChannelCost": 15,
+      "fixedDeadlineSchedule": {
+        "channels": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "cost": 12,
+        "provenLowerBound": 10,
+        "optimal": false
+      },
+      "adaptive": {
+        "policyStates": 125,
+        "zeroReadStates": 20,
+        "recovered": 484,
+        "meanScalarReads": 8.661157024793388,
+        "min": 5,
+        "max": 10,
+        "histogram": {
+          "5": 6,
+          "6": 12,
+          "7": 70,
+          "8": 80,
+          "9": 200,
+          "10": 116
+        },
+        "cheapestExample": {
+          "route": [
+            3,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "trace": [
+            {
+              "t": 1,
+              "channels": [
+                0,
+                1
+              ],
+              "value": "0,1",
+              "candidatesBefore": 484,
+              "candidatesAfter": 124,
+              "criticalPatterns": 5
+            },
+            {
+              "t": 2,
+              "channels": [
+                0,
+                2
+              ],
+              "value": "0,0",
+              "candidatesBefore": 124,
+              "candidatesAfter": 10,
+              "criticalPatterns": 3
+            },
+            {
+              "t": 3,
+              "channels": [
+                0
+              ],
+              "value": "0",
+              "candidatesBefore": 10,
+              "candidatesAfter": 3,
+              "criticalPatterns": 1
+            },
+            {
+              "t": 4,
+              "channels": [],
+              "value": "",
+              "candidatesBefore": 3,
+              "candidatesAfter": 3,
+              "criticalPatterns": 0
+            },
+            {
+              "t": 5,
+              "channels": [],
+              "value": "",
+              "candidatesBefore": 3,
+              "candidatesAfter": 3,
+              "criticalPatterns": 0
+            }
+          ]
+        },
+        "costliestExample": {
+          "route": [
+            4,
+            0,
+            3,
+            0,
+            2,
+            1
+          ],
+          "trace": [
+            {
+              "t": 1,
+              "channels": [
+                0,
+                1
+              ],
+              "value": "0,0",
+              "candidatesBefore": 484,
+              "candidatesAfter": 124,
+              "criticalPatterns": 5
+            },
+            {
+              "t": 2,
+              "channels": [
+                0,
+                2
+              ],
+              "value": "1,1",
+              "candidatesBefore": 124,
+              "candidatesAfter": 47,
+              "criticalPatterns": 3
+            },
+            {
+              "t": 3,
+              "channels": [
+                1,
+                4
+              ],
+              "value": "1,1",
+              "candidatesBefore": 47,
+              "candidatesAfter": 13,
+              "criticalPatterns": 4
+            },
+            {
+              "t": 4,
+              "channels": [
+                0,
+                1
+              ],
+              "value": "2,1",
+              "candidatesBefore": 13,
+              "candidatesAfter": 7,
+              "criticalPatterns": 3
+            },
+            {
+              "t": 5,
+              "channels": [
+                0,
+                1
+              ],
+              "value": "2,1",
+              "candidatesBefore": 7,
+              "candidatesAfter": 2,
+              "criticalPatterns": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "diamond+bypass longer horizon (transfer)",
+      "base": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "paths": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          3,
+          5,
+          2
+        ]
+      ],
+      "horizon": 7,
+      "histories": 1156,
+      "endpoints": 14,
+      "sameEndpointPairs": 60578,
+      "allCounters": 36,
+      "priorFixedChannelCost": null,
+      "fixedDeadlineSchedule": {
+        "channels": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "cost": 15,
+        "provenLowerBound": 12,
+        "optimal": false
+      },
+      "adaptive": {
+        "policyStates": 287,
+        "zeroReadStates": 66,
+        "recovered": 1156,
+        "meanScalarReads": 10.332179930795848,
+        "min": 7,
+        "max": 13,
+        "histogram": {
+          "7": 32,
+          "8": 88,
+          "9": 264,
+          "10": 152,
+          "11": 364,
+          "12": 212,
+          "13": 44
+        },
+        "cheapestExample": {
+          "route": [
+            3,
+            1,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "trace": [
+            {
+              "t": 1,
+              "channels": [
+                0,
+                1
+              ],
+              "value": "0,1",
+              "candidatesBefore": 1156,
+              "candidatesAfter": 296,
+              "criticalPatterns": 5
+            },
+            {
+              "t": 2,
+              "channels": [
+                0,
+                2
+              ],
+              "value": "0,1",
+              "candidatesBefore": 296,
+              "candidatesAfter": 74,
+              "criticalPatterns": 3
+            },
+            {
+              "t": 3,
+              "channels": [
+                3
+              ],
+              "value": "0",
+              "candidatesBefore": 74,
+              "candidatesAfter": 20,
+              "criticalPatterns": 1
+            },
+            {
+              "t": 4,
+              "channels": [
+                0
+              ],
+              "value": "2",
+              "candidatesBefore": 20,
+              "candidatesAfter": 12,
+              "criticalPatterns": 1
+            },
+            {
+              "t": 5,
+              "channels": [
+                0
+              ],
+              "value": "3",
+              "candidatesBefore": 12,
+              "candidatesAfter": 4,
+              "criticalPatterns": 1
+            },
+            {
+              "t": 6,
+              "channels": [],
+              "value": "",
+              "candidatesBefore": 4,
+              "candidatesAfter": 4,
+              "criticalPatterns": 0
+            }
+          ]
+        },
+        "costliestExample": {
+          "route": [
+            0,
+            4,
+            3,
+            0,
+            0,
+            2,
+            1
+          ],
+          "trace": [
+            {
+              "t": 1,
+              "channels": [
+                0,
+                1
+              ],
+              "value": "1,0",
+              "candidatesBefore": 1156,
+              "candidatesAfter": 564,
+              "criticalPatterns": 5
+            },
+            {
+              "t": 2,
+              "channels": [
+                0,
+                1
+              ],
+              "value": "1,0",
+              "candidatesBefore": 564,
+              "candidatesAfter": 194,
+              "criticalPatterns": 5
+            },
+            {
+              "t": 3,
+              "channels": [
+                1,
+                4
+              ],
+              "value": "1,1",
+              "candidatesBefore": 194,
+              "candidatesAfter": 66,
+              "criticalPatterns": 4
+            },
+            {
+              "t": 4,
+              "channels": [
+                0,
+                1
+              ],
+              "value": "2,1",
+              "candidatesBefore": 66,
+              "candidatesAfter": 50,
+              "criticalPatterns": 3
+            },
+            {
+              "t": 5,
+              "channels": [
+                0,
+                1
+              ],
+              "value": "3,1",
+              "candidatesBefore": 50,
+              "candidatesAfter": 22,
+              "criticalPatterns": 5
+            },
+            {
+              "t": 6,
+              "channels": [
+                0,
+                1,
+                5
+              ],
+              "value": "3,1,2",
+              "candidatesBefore": 22,
+              "candidatesAfter": 2,
+              "criticalPatterns": 7
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "schema": "fieldwork.atlas.v1",
+  "collections": [
+    {
+      "id": "leedskalnin",
+      "title": "Leedskalnin / Coral Castle",
+      "domain": "Mechanics",
+      "status": "Recovered; historical claims separated from mechanics",
+      "sources": [
+        {
+          "id": "LEEDSKALNIN-01",
+          "title": "Coral Castle gate and magnetic corpus",
+          "url": "https://github.com/the-static-collective/national-treasure/pull/67"
+        },
+        {
+          "id": "LEEDSKALNIN-02",
+          "title": "Two currents technical-text investigation",
+          "url": "https://github.com/the-static-collective/national-treasure/pull/68"
+        }
+      ],
+      "template": {
+        "schema": "fieldwork.notebook.v1",
+        "records": [
+          {
+            "id": "leedskalnin-bench-001-proposal",
+            "created": "2026-11-29T00:00:00Z",
+            "title": "LEEDSKALNIN-001 — Balanced pivot",
+            "source": "https://github.com/the-static-collective/national-treasure/pull/67\nhttps://github.com/the-static-collective/national-treasure/pull/68",
+            "claim": "Does moving a pivot toward the measured center of mass reduce static holding torque?",
+            "method": "Use a small wooden beam and captive weights; measure lever arms, force and pivot position; compare predicted torque with repeated spring-scale readings. Keep loads light and stable.",
+            "obs": "",
+            "state": "proposed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "radio",
+      "title": "Radio propagation",
+      "domain": "Electromagnetism",
+      "status": "Recovered; established neighboring mechanisms",
+      "sources": [
+        {
+          "id": "RADIO-01",
+          "title": "Radio mechanism thread",
+          "url": "https://github.com/the-static-collective/national-treasure/blob/main/threads/radio-propagation.md"
+        }
+      ],
+      "template": {
+        "schema": "fieldwork.notebook.v1",
+        "records": [
+          {
+            "id": "radio-bench-001-proposal",
+            "created": "2026-11-29T00:00:00Z",
+            "title": "RADIO-001 — Passive reception",
+            "source": "https://github.com/the-static-collective/national-treasure/blob/main/threads/radio-propagation.md",
+            "claim": "Does receiver orientation change signal-to-noise ratio at a fixed location?",
+            "method": "Receive-only radio or SDR; use the same station, bandwidth, gain and position; repeat randomized antenna orientations and log time and SNR. No transmitting.",
+            "obs": "",
+            "state": "proposed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "waveguides",
+      "title": "Acoustic waveguides",
+      "domain": "Acoustics",
+      "status": "Recovered; ordinary acoustic mechanisms",
+      "sources": [
+        {
+          "id": "WAVEGUIDES-01",
+          "title": "Propagation and relational boundaries",
+          "url": "https://github.com/the-static-collective/national-treasure/pull/27"
+        }
+      ],
+      "template": {
+        "schema": "fieldwork.notebook.v1",
+        "records": [
+          {
+            "id": "waveguides-bench-001-proposal",
+            "created": "2026-11-29T00:00:00Z",
+            "title": "WAVEGUIDES-001 — Tube resonance",
+            "source": "https://github.com/the-static-collective/national-treasure/pull/27",
+            "claim": "Does changing an open tube's length change the dominant resonance as predicted?",
+            "method": "Use paper tubes, low-volume speaker and microphone; keep distance fixed, record spectra and background; compare approximate f=c/(2L), including end correction; repeat.",
+            "obs": "",
+            "state": "proposed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mathal",
+      "title": "Boundary–flow / Mutated Mathal Model",
+      "domain": "Mathematics",
+      "status": "Recovered; cross-case H0 only",
+      "sources": [
+        {
+          "id": "MATHAL-01",
+          "title": "Hostile hypothesis bounty board",
+          "url": "https://github.com/the-static-collective/national-treasure/pull/49"
+        }
+      ],
+      "template": {
+        "schema": "fieldwork.notebook.v1",
+        "records": [
+          {
+            "id": "mathal-bench-001-proposal",
+            "created": "2026-11-29T00:00:00Z",
+            "title": "MATHAL-001 — Boundary model",
+            "source": "https://github.com/the-static-collective/national-treasure/pull/49",
+            "claim": "Can a geometry-based model predict a held-out response better than a simpler baseline?",
+            "method": "Choose one existing acoustic or mechanical dataset; preregister model, baseline, loss and held-out split; retain residuals and failures. No cross-domain mechanism inferred.",
+            "obs": "",
+            "state": "proposed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "schauberger",
+      "title": "Viktor Schauberger",
+      "domain": "Fluid dynamics",
+      "status": "Historical patents; extraordinary claims unverified",
+      "sources": [
+        {
+          "id": "SCHAUBERGER-01",
+          "title": "PKS family archive",
+          "url": "https://pks.or.at/en/"
+        },
+        {
+          "id": "SCHAUBERGER-02",
+          "title": "Patent catalog",
+          "url": "https://pks.or.at/en/patents/"
+        },
+        {
+          "id": "SCHAUBERGER-03",
+          "title": "Vortex File — historical source map",
+          "url": "https://schaubergerfiles.com/vortex-file/"
+        }
+      ],
+      "template": {
+        "schema": "fieldwork.notebook.v1",
+        "records": [
+          {
+            "id": "schauberger-bench-001-proposal",
+            "created": "2026-11-29T00:00:00Z",
+            "title": "SCHAUBERGER-001 — Water path comparison",
+            "source": "https://pks.or.at/en/\nhttps://pks.or.at/en/patents/\nhttps://schaubergerfiles.com/vortex-file/",
+            "claim": "Does a curved inlet alter drain time and observed circulation relative to a straight inlet?",
+            "method": "Use gravity-fed room-temperature water and small transparent containers; match initial head and outlet size, record volume/time, repeat and randomize. No pressure vessels, pumps or energy gain inference.",
+            "obs": "",
+            "state": "proposed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "russell",
+      "title": "Walter Russell",
+      "domain": "History of science",
+      "status": "Author's cosmology; not established physics",
+      "sources": [
+        {
+          "id": "RUSSELL-01",
+          "title": "The Universal One (1926), Library of Congress",
+          "url": "https://www.loc.gov/item/27004508/"
+        }
+      ],
+      "template": {
+        "schema": "fieldwork.notebook.v1",
+        "records": [
+          {
+            "id": "russell-bench-001-proposal",
+            "created": "2026-11-29T00:00:00Z",
+            "title": "RUSSELL-001 — Claim reconstruction",
+            "source": "https://www.loc.gov/item/27004508/",
+            "claim": "Can one selected diagram be translated into a dimensionally consistent prediction distinguishable from a conventional baseline?",
+            "method": "Record exact page, definitions, quantities, assumptions and competing prediction. If no measurable distinction can be stated, mark held; do not invent missing equations.",
+            "obs": "",
+            "state": "proposed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chladni",
+      "title": "Ernst Chladni",
+      "domain": "Acoustics",
+      "status": "Established vibration mechanics; original illustrated text",
+      "sources": [
+        {
+          "id": "CHLADNI-01",
+          "title": "Entdeckungen über die Theorie des Klanges (1787), ETH",
+          "url": "https://www.e-rara.ch/zut/content/titleinfo/1308214?query=Chladni"
+        },
+        {
+          "id": "CHLADNI-02",
+          "title": "Smithsonian historical catalog",
+          "url": "https://www.sil.si.edu/ondisplay/heraldsofscience/heralds_books.cfm?category=physics"
+        }
+      ],
+      "template": {
+        "schema": "fieldwork.notebook.v1",
+        "records": [
+          {
+            "id": "chladni-bench-001-proposal",
+            "created": "2026-11-29T00:00:00Z",
+            "title": "CHLADNI-001 — Nodal patterns",
+            "source": "https://www.e-rara.ch/zut/content/titleinfo/1308214?query=Chladni\nhttps://www.sil.si.edu/ondisplay/heraldsofscience/heralds_books.cfm?category=physics",
+            "claim": "Do changing frequency and support position change nodal patterns of a light plate?",
+            "method": "Use a small securely supported plate, low-level excitation, coarse non-dusty granules and eye protection; photograph repeatable patterns, record frequency and support. Avoid glass and high sound levels.",
+            "obs": "",
+            "state": "proposed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "keely",
+      "title": "John Worrell Keely",
+      "domain": "History of science",
+      "status": "Historical disputed machinery; no validated free-energy claim",
+      "sources": [
+        {
+          "id": "KEELY-01",
+          "title": "Moore, Keely and His Discoveries (1893), Smithsonian",
+          "url": "https://www.si.edu/object/keely-and-his-discoveries-aerial-navigation-mrs-bloomfield-moore%3Asiris_sil_49642"
+        },
+        {
+          "id": "KEELY-02",
+          "title": "Historical analysis of Keely and thermodynamics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31204338/"
+        }
+      ],
+      "template": {
+        "schema": "fieldwork.notebook.v1",
+        "records": [
+          {
+            "id": "keely-bench-001-proposal",
+            "created": "2026-11-29T00:00:00Z",
+            "title": "KEELY-001 — Energy accounting audit",
+            "source": "https://www.si.edu/object/keely-and-his-discoveries-aerial-navigation-mrs-bloomfield-moore%3Asiris_sil_49642\nhttps://pubmed.ncbi.nlm.nih.gov/31204338/",
+            "claim": "Can a reported motor observation distinguish stored energy and hidden input from net energy production?",
+            "method": "Use historical source analysis only. Draw system boundary, list measured/unmeasured inputs, outputs and stored energy; mark unknown quantities. No pressure or powered apparatus.",
+            "obs": "",
+            "state": "proposed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "brown",
+      "title": "Thomas Townsend Brown",
+      "domain": "Electromagnetism",
+      "status": "Patent claims and electrokinetic mechanisms; gravity claims unsupported",
+      "sources": [
+        {
+          "id": "BROWN-01",
+          "title": "Electrokinetic apparatus US2949550",
+          "url": "https://patents.google.com/patent/US2949550A/en"
+        },
+        {
+          "id": "BROWN-02",
+          "title": "Electrokinetic apparatus US3187206",
+          "url": "https://patents.google.com/patent/US3187206A/en"
+        }
+      ],
+      "template": {
+        "schema": "fieldwork.notebook.v1",
+        "records": [
+          {
+            "id": "brown-bench-001-proposal",
+            "created": "2026-11-29T00:00:00Z",
+            "title": "BROWN-001 — Momentum accounting",
+            "source": "https://patents.google.com/patent/US2949550A/en\nhttps://patents.google.com/patent/US3187206A/en",
+            "claim": "Can a published thrust observation distinguish momentum transfer to surrounding air from an alleged gravity effect?",
+            "method": "Desk-only comparison of reported pressure, airflow, electrical input and force; identify missing controls and uncertainties. No high-voltage experiment or apparatus construction.",
+            "obs": "",
+            "state": "proposed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "faraday",
+      "title": "Michael Faraday",
+      "domain": "Electromagnetism",
+      "status": "Established induction; primary text",
+      "sources": [
+        {
+          "id": "FARADAY-01",
+          "title": "Experimental Researches in Electricity, vol. 1",
+          "url": "https://www.gutenberg.org/ebooks/14986"
+        },
+        {
+          "id": "FARADAY-02",
+          "title": "Library of Congress edition",
+          "url": "https://www.loc.gov/item/03006832"
+        }
+      ],
+      "template": {
+        "schema": "fieldwork.notebook.v1",
+        "records": [
+          {
+            "id": "faraday-bench-001-proposal",
+            "created": "2026-11-29T00:00:00Z",
+            "title": "FARADAY-001 — Induction baseline",
+            "source": "https://www.gutenberg.org/ebooks/14986\nhttps://www.loc.gov/item/03006832",
+            "claim": "Does reversing a weak magnet's motion reverse the sign of induced voltage?",
+            "method": "Use a small ordinary magnet and unpowered low-voltage coil connected to a meter; repeat approach and withdrawal at comparable speed; record polarity and baseline. No mains or large magnets.",
+            "obs": "",
+            "state": "proposed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maxwell",
+      "title": "James Clerk Maxwell",
+      "domain": "Electromagnetism",
+      "status": "Established classical field theory; primary text",
+      "sources": [
+        {
+          "id": "MAXWELL-01",
+          "title": "A Treatise on Electricity and Magnetism (1873)",
+          "url": "https://www.loc.gov/item/03015568/"
+        },
+        {
+          "id": "MAXWELL-02",
+          "title": "CMU digital collection",
+          "url": "https://digitalcollections.library.cmu.edu/node/68495"
+        }
+      ],
+      "template": {
+        "schema": "fieldwork.notebook.v1",
+        "records": [
+          {
+            "id": "maxwell-bench-001-proposal",
+            "created": "2026-11-29T00:00:00Z",
+            "title": "MAXWELL-001 — Field-model convergence",
+            "source": "https://www.loc.gov/item/03015568/\nhttps://digitalcollections.library.cmu.edu/node/68495",
+            "claim": "Does reducing numerical grid spacing converge toward a known simple electrostatic solution?",
+            "method": "Use offline numerical calculations only; compare against an analytic parallel-plate idealization with declared boundary assumptions; log grid, residual and error.",
+            "obs": "",
+            "state": "proposed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "helmholtz",
+      "title": "Hermann von Helmholtz",
+      "domain": "Acoustics",
+      "status": "Established acoustic principles; historical text",
+      "sources": [
+        {
+          "id": "HELMHOLTZ-01",
+          "title": "On the Sensations of Tone, editions",
+          "url": "https://openlibrary.org/works/OL95303W/Lehre_von_den_Tonempfindungen"
+        }
+      ],
+      "template": {
+        "schema": "fieldwork.notebook.v1",
+        "records": [
+          {
+            "id": "helmholtz-bench-001-proposal",
+            "created": "2026-11-29T00:00:00Z",
+            "title": "HELMHOLTZ-001 — Guitar harmonics",
+            "source": "https://openlibrary.org/works/OL95303W/Lehre_von_den_Tonempfindungen",
+            "claim": "Does lightly touching a string at its midpoint preferentially reveal the second harmonic?",
+            "method": "Use a guitar and microphone at fixed distance and low sound level; compare open string with midpoint harmonic; record spectra and repeated trials.",
+            "obs": "",
+            "state": "proposed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fuller",
+      "title": "Buckminster Fuller",
+      "domain": "Structures",
+      "status": "Historical patents; established structural statics",
+      "sources": [
+        {
+          "id": "FULLER-01",
+          "title": "Fuller Institute patent catalog",
+          "url": "https://www.bfi.org/about-fuller/bibliography/patents/"
+        },
+        {
+          "id": "FULLER-02",
+          "title": "Tensile-integrity structures US3063521",
+          "url": "https://patents.google.com/patent/US3063521A/en"
+        }
+      ],
+      "template": {
+        "schema": "fieldwork.notebook.v1",
+        "records": [
+          {
+            "id": "fuller-bench-001-proposal",
+            "created": "2026-11-29T00:00:00Z",
+            "title": "FULLER-001 — Lightweight structures",
+            "source": "https://www.bfi.org/about-fuller/bibliography/patents/\nhttps://patents.google.com/patent/US3063521A/en",
+            "claim": "At matched material mass, does geometry change small-load deflection?",
+            "method": "Make lightweight paper/stick models with low-tension string; compare small captive loads and deflection; note joints and failure conditions. No overhead or human-supporting loads.",
+            "obs": "",
+            "state": "proposed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "davinci",
+      "title": "Leonardo da Vinci",
+      "domain": "Mechanics",
+      "status": "Original notebooks; modern reconstruction distinct",
+      "sources": [
+        {
+          "id": "DAVINCI-01",
+          "title": "V&A notebooks",
+          "url": "https://www.vam.ac.uk/articles/leonardo-da-vincis-notebooks"
+        },
+        {
+          "id": "DAVINCI-02",
+          "title": "e-Leo digital archive",
+          "url": "https://www.leonardodigitale.com/en/browse/"
+        }
+      ],
+      "template": {
+        "schema": "fieldwork.notebook.v1",
+        "records": [
+          {
+            "id": "davinci-bench-001-proposal",
+            "created": "2026-11-29T00:00:00Z",
+            "title": "DAVINCI-001 — Gear ratio",
+            "source": "https://www.vam.ac.uk/articles/leonardo-da-vincis-notebooks\nhttps://www.leonardodigitale.com/en/browse/",
+            "claim": "Does an ideal gear-pair model predict the rotation ratio of a small hand-turned model?",
+            "method": "Record source folio if using a historic design; otherwise label modern generic specimen. Use paper or cardboard gears; count teeth and turns, compare ratio and reversal; no powered machinery.",
+            "obs": "",
+            "state": "proposed"
+          }
+        ]
+      }
+    }
+  ],
+  "existing": [
+    {
+      "id": "tesla",
+      "title": "Tesla patent library",
+      "path": "../index.html"
+    },
+    {
+      "id": "grebennikov",
+      "title": "Grebennikov",
+      "path": "grebennikov.html"
+    },
+    {
+      "id": "lynchpin",
+      "title": "Lynchpin",
+      "path": "lynchpin.html"
+    }
+  ]
+}

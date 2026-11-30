@@ -1,0 +1,830 @@
+{
+  "schema": "fieldwork.convergence-005.extension.v1",
+  "status": "EXPLORATORY_SAME_INVESTIGATOR",
+  "models": 345,
+  "challenge": [
+    {
+      "seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probe": 0,
+      "base": 16,
+      "f": [
+        0,
+        0,
+        6,
+        6,
+        0
+      ]
+    },
+    {
+      "seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probe": 1,
+      "base": 2,
+      "f": [
+        0,
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probe": 2,
+      "base": 10,
+      "f": [
+        0,
+        7,
+        6,
+        0,
+        0
+      ]
+    },
+    {
+      "seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probe": 3,
+      "base": 10,
+      "f": [
+        0,
+        0,
+        0,
+        6,
+        0
+      ]
+    },
+    {
+      "seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "probe": 0,
+      "base": 2,
+      "f": [
+        0,
+        0,
+        6,
+        0,
+        0
+      ]
+    },
+    {
+      "seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "probe": 1,
+      "base": 16,
+      "f": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "probe": 2,
+      "base": 10,
+      "f": [
+        0,
+        0,
+        6,
+        0,
+        0
+      ]
+    },
+    {
+      "seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "probe": 3,
+      "base": 10,
+      "f": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "probe": 0,
+      "base": 9,
+      "f": [
+        0,
+        0,
+        6,
+        0,
+        0
+      ]
+    },
+    {
+      "seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "probe": 1,
+      "base": 9,
+      "f": [
+        0,
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "probe": 2,
+      "base": 24,
+      "f": [
+        7,
+        7,
+        6,
+        0,
+        0
+      ]
+    },
+    {
+      "seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "probe": 3,
+      "base": 10,
+      "f": [
+        7,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seq": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "probe": 0,
+      "base": 9,
+      "f": [
+        0,
+        0,
+        6,
+        6,
+        0
+      ]
+    },
+    {
+      "seq": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "probe": 1,
+      "base": 9,
+      "f": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seq": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "probe": 2,
+      "base": 10,
+      "f": [
+        7,
+        0,
+        6,
+        0,
+        0
+      ]
+    },
+    {
+      "seq": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "probe": 3,
+      "base": 24,
+      "f": [
+        7,
+        0,
+        0,
+        6,
+        0
+      ]
+    },
+    {
+      "seq": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2
+      ],
+      "probe": 0,
+      "base": 9,
+      "f": [
+        0,
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "seq": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2
+      ],
+      "probe": 1,
+      "base": 9,
+      "f": [
+        0,
+        4,
+        0,
+        0,
+        6
+      ]
+    },
+    {
+      "seq": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2
+      ],
+      "probe": 2,
+      "base": 14,
+      "f": [
+        3,
+        4,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seq": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2
+      ],
+      "probe": 3,
+      "base": 12,
+      "f": [
+        3,
+        0,
+        0,
+        2,
+        6
+      ]
+    },
+    {
+      "seq": [
+        3,
+        2,
+        1,
+        0,
+        3,
+        2,
+        1
+      ],
+      "probe": 0,
+      "base": 8,
+      "f": [
+        0,
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "seq": [
+        3,
+        2,
+        1,
+        0,
+        3,
+        2,
+        1
+      ],
+      "probe": 1,
+      "base": 10,
+      "f": [
+        0,
+        3,
+        0,
+        0,
+        6
+      ]
+    },
+    {
+      "seq": [
+        3,
+        2,
+        1,
+        0,
+        3,
+        2,
+        1
+      ],
+      "probe": 2,
+      "base": 14,
+      "f": [
+        4,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seq": [
+        3,
+        2,
+        1,
+        0,
+        3,
+        2,
+        1
+      ],
+      "probe": 3,
+      "base": 14,
+      "f": [
+        4,
+        0,
+        0,
+        2,
+        6
+      ]
+    }
+  ],
+  "results": [
+    {
+      "world": "three simultaneous terms",
+      "priorDecision": "HOLD_MODEL_FAMILY",
+      "trainingCompatible": [
+        "triple-0:1-1:1-2:1"
+      ],
+      "frozenPredictions": [
+        {
+          "id": "triple-0:1-1:1-2:1",
+          "predictions": [
+            22,
+            9,
+            23,
+            10,
+            8,
+            16,
+            16,
+            10,
+            15,
+            16,
+            44,
+            17,
+            15,
+            9,
+            23,
+            31,
+            9,
+            13,
+            21,
+            15,
+            8,
+            13,
+            21,
+            18
+          ]
+        }
+      ],
+      "freshActual": [
+        22,
+        9,
+        23,
+        10,
+        8,
+        16,
+        16,
+        10,
+        15,
+        16,
+        44,
+        17,
+        15,
+        9,
+        23,
+        31,
+        9,
+        13,
+        21,
+        15,
+        8,
+        13,
+        21,
+        18
+      ],
+      "passing": [
+        "triple-0:1-1:1-2:1"
+      ],
+      "decision": "UNIQUE_EXTENSION_ON_TESTS"
+    },
+    {
+      "world": "unmodeled negative coupling",
+      "priorDecision": "HOLD_MODEL_FAMILY",
+      "trainingCompatible": [
+        "negative-1--2"
+      ],
+      "frozenPredictions": [
+        {
+          "id": "negative-1--2",
+          "predictions": [
+            16,
+            -12,
+            -4,
+            10,
+            2,
+            16,
+            10,
+            10,
+            9,
+            -5,
+            10,
+            10,
+            9,
+            9,
+            10,
+            24,
+            9,
+            1,
+            6,
+            12,
+            8,
+            4,
+            8,
+            14
+          ]
+        }
+      ],
+      "freshActual": [
+        16,
+        -12,
+        -4,
+        10,
+        2,
+        16,
+        10,
+        10,
+        9,
+        -5,
+        10,
+        10,
+        9,
+        9,
+        10,
+        24,
+        9,
+        1,
+        6,
+        12,
+        8,
+        4,
+        8,
+        14
+      ],
+      "passing": [
+        "negative-1--2"
+      ],
+      "decision": "UNIQUE_EXTENSION_ON_TESTS"
+    },
+    {
+      "world": "late-onset mechanism",
+      "priorDecision": "HOLD_VALIDATION",
+      "trainingCompatible": [
+        "BASE+onset-5"
+      ],
+      "frozenPredictions": [
+        {
+          "id": "BASE+onset-5",
+          "predictions": [
+            23,
+            9,
+            17,
+            17,
+            9,
+            23,
+            17,
+            17,
+            16,
+            16,
+            31,
+            17,
+            16,
+            16,
+            17,
+            31,
+            16,
+            16,
+            21,
+            19,
+            15,
+            17,
+            21,
+            21
+          ]
+        }
+      ],
+      "freshActual": [
+        23,
+        9,
+        17,
+        17,
+        9,
+        23,
+        17,
+        17,
+        16,
+        16,
+        31,
+        17,
+        16,
+        16,
+        17,
+        31,
+        16,
+        16,
+        21,
+        19,
+        15,
+        17,
+        21,
+        21
+      ],
+      "passing": [
+        "BASE+onset-5"
+      ],
+      "decision": "UNIQUE_EXTENSION_ON_TESTS"
+    },
+    {
+      "world": "beyond experimental horizon",
+      "priorDecision": "BASE_COMPATIBLE",
+      "trainingCompatible": [
+        "BASE+onset-6"
+      ],
+      "frozenPredictions": [
+        {
+          "id": "BASE+onset-6",
+          "predictions": [
+            23,
+            9,
+            17,
+            17,
+            9,
+            23,
+            17,
+            17,
+            16,
+            16,
+            31,
+            17,
+            16,
+            16,
+            17,
+            31,
+            16,
+            16,
+            21,
+            19,
+            15,
+            17,
+            21,
+            21
+          ]
+        }
+      ],
+      "freshActual": [
+        23,
+        9,
+        17,
+        17,
+        9,
+        23,
+        17,
+        17,
+        16,
+        16,
+        31,
+        17,
+        16,
+        16,
+        17,
+        31,
+        16,
+        16,
+        21,
+        19,
+        15,
+        17,
+        21,
+        21
+      ],
+      "passing": [
+        "BASE+onset-6"
+      ],
+      "decision": "UNIQUE_EXTENSION_ON_TESTS"
+    },
+    {
+      "world": "alias of an extension until later",
+      "priorDecision": "REVISION_SUPPORTED_WITHIN_FAMILY",
+      "trainingCompatible": [
+        "F1x1+onset-6"
+      ],
+      "frozenPredictions": [
+        {
+          "id": "F1x1+onset-6",
+          "predictions": [
+            23,
+            9,
+            17,
+            17,
+            9,
+            23,
+            17,
+            17,
+            16,
+            16,
+            38,
+            24,
+            16,
+            16,
+            24,
+            38,
+            16,
+            16,
+            24,
+            22,
+            15,
+            17,
+            25,
+            25
+          ]
+        }
+      ],
+      "freshActual": [
+        23,
+        9,
+        17,
+        17,
+        9,
+        23,
+        17,
+        17,
+        16,
+        16,
+        38,
+        24,
+        16,
+        16,
+        24,
+        38,
+        16,
+        16,
+        24,
+        22,
+        15,
+        17,
+        25,
+        25
+      ],
+      "passing": [
+        "F1x1+onset-6"
+      ],
+      "decision": "UNIQUE_EXTENSION_ON_TESTS"
+    }
+  ],
+  "limits": "Expanded grammar deliberately designed after inspecting first outsider results; uses all prior observations including length-six challenge for exact training. No fault injection in this exploratory follow-up. Length-seven probe outcomes evaluated only after candidate predictions frozen in code; synthetic, not external blind validation or unrestricted model induction."
+}

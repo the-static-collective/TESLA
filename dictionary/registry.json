@@ -1,0 +1,211 @@
+{
+  "schema": "fieldwork.static-dictionary.v1",
+  "status": "HELD_EXPERIMENTAL",
+  "operators": [
+    {
+      "schema": "fieldwork.operator.v1",
+      "id": "SD-001",
+      "version": 1,
+      "name": "bilinear coupling",
+      "expression": "(x*y)",
+      "polynomial": [
+        [
+          "1,1,0,0",
+          1
+        ]
+      ],
+      "primitiveNodes": 3,
+      "inputs": [
+        "x",
+        "y",
+        "z",
+        "q"
+      ],
+      "domain": "integer synthetic residual features; mathematical polynomial, not physical causal identification",
+      "source": {
+        "path": "experiments/convergence-006/result.json",
+        "blob": "1b5934f1e6b83f94ca3b8ccce7b22ab4f20c25cf",
+        "case": "bilinear coupling"
+      },
+      "dependencies": [],
+      "state": "HELD",
+      "limits": "Same-investigator synthetic evidence; not independently admitted. Offset origin not identifiable from residual alone."
+    },
+    {
+      "schema": "fieldwork.operator.v1",
+      "id": "SD-002",
+      "version": 1,
+      "name": "compound gain",
+      "expression": "(x+(x*y))",
+      "polynomial": [
+        [
+          "1,0,0,0",
+          1
+        ],
+        [
+          "1,1,0,0",
+          1
+        ]
+      ],
+      "primitiveNodes": 5,
+      "inputs": [
+        "x",
+        "y",
+        "z",
+        "q"
+      ],
+      "domain": "integer synthetic residual features; mathematical polynomial, not physical causal identification",
+      "source": {
+        "path": "experiments/convergence-006/result.json",
+        "blob": "1b5934f1e6b83f94ca3b8ccce7b22ab4f20c25cf",
+        "case": "compound gain"
+      },
+      "dependencies": [],
+      "state": "HELD",
+      "limits": "Same-investigator synthetic evidence; not independently admitted. Offset origin not identifiable from residual alone."
+    },
+    {
+      "schema": "fieldwork.operator.v1",
+      "id": "SD-003",
+      "version": 1,
+      "name": "signed residual",
+      "expression": "((x*y)-z)",
+      "polynomial": [
+        [
+          "0,0,1,0",
+          -1
+        ],
+        [
+          "1,1,0,0",
+          1
+        ]
+      ],
+      "primitiveNodes": 5,
+      "inputs": [
+        "x",
+        "y",
+        "z",
+        "q"
+      ],
+      "domain": "integer synthetic residual features; mathematical polynomial, not physical causal identification",
+      "source": {
+        "path": "experiments/convergence-006/result.json",
+        "blob": "1b5934f1e6b83f94ca3b8ccce7b22ab4f20c25cf",
+        "case": "signed residual"
+      },
+      "dependencies": [],
+      "state": "HELD",
+      "limits": "Same-investigator synthetic evidence; not independently admitted. Offset origin not identifiable from residual alone."
+    },
+    {
+      "schema": "fieldwork.operator.v1",
+      "id": "SD-004",
+      "version": 1,
+      "name": "quadratic feedback",
+      "expression": "(z+(x*x))",
+      "polynomial": [
+        [
+          "0,0,1,0",
+          1
+        ],
+        [
+          "2,0,0,0",
+          1
+        ]
+      ],
+      "primitiveNodes": 5,
+      "inputs": [
+        "x",
+        "y",
+        "z",
+        "q"
+      ],
+      "domain": "integer synthetic residual features; mathematical polynomial, not physical causal identification",
+      "source": {
+        "path": "experiments/convergence-006/result.json",
+        "blob": "1b5934f1e6b83f94ca3b8ccce7b22ab4f20c25cf",
+        "case": "quadratic feedback"
+      },
+      "dependencies": [],
+      "state": "HELD",
+      "limits": "Same-investigator synthetic evidence; not independently admitted. Offset origin not identifiable from residual alone."
+    },
+    {
+      "schema": "fieldwork.operator.v1",
+      "id": "SD-005",
+      "version": 1,
+      "name": "conditional route coupling",
+      "expression": "(x*(y*q))",
+      "polynomial": [
+        [
+          "1,1,0,1",
+          1
+        ]
+      ],
+      "primitiveNodes": 5,
+      "inputs": [
+        "x",
+        "y",
+        "z",
+        "q"
+      ],
+      "domain": "integer synthetic residual features; mathematical polynomial, not physical causal identification",
+      "source": {
+        "path": "experiments/convergence-006/result.json",
+        "blob": "1b5934f1e6b83f94ca3b8ccce7b22ab4f20c25cf",
+        "case": "conditional route coupling"
+      },
+      "dependencies": [],
+      "state": "HELD",
+      "limits": "Same-investigator synthetic evidence; not independently admitted. Offset origin not identifiable from residual alone."
+    },
+    {
+      "schema": "fieldwork.operator.v1",
+      "id": "SD-006",
+      "version": 1,
+      "name": "unmodeled sensor offset or physical offset",
+      "expression": "(1+(x*y))",
+      "polynomial": [
+        [
+          "0,0,0,0",
+          1
+        ],
+        [
+          "1,1,0,0",
+          1
+        ]
+      ],
+      "primitiveNodes": 5,
+      "inputs": [
+        "x",
+        "y",
+        "z",
+        "q"
+      ],
+      "domain": "integer synthetic residual features; mathematical polynomial, not physical causal identification",
+      "source": {
+        "path": "experiments/convergence-006/result.json",
+        "blob": "1b5934f1e6b83f94ca3b8ccce7b22ab4f20c25cf",
+        "case": "unmodeled sensor offset or physical offset"
+      },
+      "dependencies": [],
+      "state": "HELD",
+      "limits": "Same-investigator synthetic evidence; not independently admitted. Offset origin not identifiable from residual alone."
+    }
+  ],
+  "events": [
+    {
+      "id": "selection-007-1",
+      "ref": "SD-001@1",
+      "action": "SELECT_FOR_EXPERIMENT",
+      "reason": "Development workload selection; no capability admission"
+    },
+    {
+      "id": "selection-007-2",
+      "ref": "SD-004@1",
+      "action": "SELECT_FOR_EXPERIMENT",
+      "reason": "Development workload selection; no capability admission"
+    }
+  ],
+  "source": "../experiments/convergence-007/result.json"
+}

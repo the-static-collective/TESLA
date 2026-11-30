@@ -1,0 +1,101 @@
+{
+  "schema": "fieldwork.collection.v1",
+  "id": "lynchpin",
+  "sources": [
+    {
+      "id": "LYN-001",
+      "title": "US granted patent 11117065",
+      "url": "https://patents.google.com/patent/US11117065B2/en",
+      "status": "Patent record; claims not performance proof"
+    },
+    {
+      "id": "LYN-002",
+      "title": "US published application 20210205727",
+      "url": "https://patents.google.com/patent/US20210205727A1/en",
+      "status": "Application and figures"
+    },
+    {
+      "id": "LYN-003",
+      "title": "European grant EP4084882B1",
+      "url": "https://patents.google.com/patent/EP4084882B1/en",
+      "status": "Patent-family member; rights and scope separate"
+    },
+    {
+      "id": "LYN-004",
+      "title": "Howard, Molter, Seely & Yee — SAE 01-16-03-0018",
+      "url": "https://doi.org/10.4271/01-16-03-0018",
+      "status": "Engineering paper; author-reported analysis and tests"
+    },
+    {
+      "id": "LYN-005",
+      "title": "Aeromolter project account",
+      "url": "https://aeromolter.com/references-lynchpin/",
+      "status": "Participating engineer's account, not independent replication"
+    },
+    {
+      "id": "LYN-006",
+      "title": "Separately built competition omnicopter",
+      "url": "https://hackaday.com/2021/01/09/six-degrees-of-freedom-omnicopter-with-ardupilot/",
+      "status": "Secondary report of separate prototype; not reproduction of every claim"
+    },
+    {
+      "id": "LYN-007",
+      "title": "Lynchpin newsletter geometry",
+      "url": "https://www.terryslynchpins.com/newsletter/1squared/volume3",
+      "status": "Inventor-owned illustrations and claims"
+    },
+    {
+      "id": "LYN-008",
+      "title": "Daily Selfslice — Terryology operator formation",
+      "url": "https://github.com/the-static-collective/the-daily-slice/blob/23c3d4bf7e4febb89919a3d54b6e8aaf3a764120/slices/2026/08/2026-08-27/the-daily-selfslice-time-passes-operator-between-1x1-and-2.md",
+      "status": "Collective mathematical reconstruction; not inventor's formalism or aircraft evidence"
+    }
+  ],
+  "related": [
+    {
+      "id": "LEEDSKALNIN",
+      "title": "Coral Castle / load paths and magnetism",
+      "url": "https://github.com/the-static-collective/national-treasure/pull/67",
+      "scope": "Balanced pivots, center-of-mass measurements, bearings; author's magnetic model kept separate from established mechanics."
+    },
+    {
+      "id": "LEEDSKALNIN-02",
+      "title": "Two Currents, Great Numbers",
+      "url": "https://github.com/the-static-collective/national-treasure/pull/68",
+      "scope": "Historical technical corpus and speculative relationship grammar; no evidence of antigravity or historical transmission."
+    },
+    {
+      "id": "RADIO",
+      "title": "Radio propagation",
+      "url": "https://github.com/the-static-collective/national-treasure/blob/main/threads/radio-propagation.md",
+      "scope": "Receive-only SDR, antenna orientation, changing propagation and signal detection; no transmission necessary."
+    },
+    {
+      "id": "ACOUSTIC",
+      "title": "Radio and ocean acoustic propagation",
+      "url": "https://github.com/the-static-collective/national-treasure/pull/27",
+      "scope": "Waveguide and boundary effects; low-level tabletop acoustic experiments."
+    },
+    {
+      "id": "MMM",
+      "title": "Boundary–flow hypothesis and adversarial bounty board",
+      "url": "https://github.com/the-static-collective/national-treasure/pull/49",
+      "scope": "Cross-domain hypothesis generator; same geometry does not establish shared mechanism."
+    }
+  ],
+  "template": {
+    "schema": "fieldwork.notebook.v1",
+    "records": [
+      {
+        "id": "lyn-001-static-vector-proposal",
+        "created": "2026-11-29T00:00:00Z",
+        "title": "LYN-001 — Static thrust geometry and controllability",
+        "source": "LYN-001; LYN-004; LYN-005",
+        "claim": "Compare abstract fixed-direction actuator geometries for local wrench rank and conditioning. Hypothesis: a noncoplanar geometry can span six-dimensional force/torque space in an ideal reversible-actuator model. Null: rank below six. Rank alone does not imply feasible thrust, stability, efficiency or safe flight.",
+        "method": "Use paper models and offline linear algebra only. Define each hypothetical actuator position r and unit direction d; build columns [d; r cross d]. Scale torque rows by a declared reference length before comparing singular values. Compare a planar vertical-thrust baseline with an abstract noncoplanar reversible set. Record assumptions, rank tolerance, singular values, center-of-mass reference and actuator constraints; distinguish generic models from patent geometry. No powered rotors or flight tests in this experiment.",
+        "obs": "",
+        "state": "proposed"
+      }
+    ]
+  }
+}
