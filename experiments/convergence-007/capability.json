@@ -1,0 +1,21 @@
+{
+  "schema": "fieldwork.capability.v1",
+  "id": "static-dictionary-007",
+  "created": "2026-11-30T00:00:00Z",
+  "title": "Versioned operator vocabulary and bounded selection",
+  "author": "FIELDWORK assistant experiment",
+  "version": "1",
+  "scope": "Finite exact polynomial construction over four declared features; six held macro passports, five representation nodes, and a deterministic 4000-generation-attempt prefix.",
+  "tags": [
+    "calculation",
+    "simulation",
+    "memory",
+    "provenance",
+    "replication"
+  ],
+  "method": "Preserve all operator definitions and exact version dependencies; select a limited working vocabulary against development tasks, freeze before challenge, compare full and primitive catalogs. Append experimental selection/retirement events; dependency retirement removes downstream availability without erasing records.",
+  "evidence": "https://github.com/the-static-collective/TESLA/blob/genesis/fieldwork-001/experiments/convergence-007/result.json — 22 candidate vocabularies, selected SD-001 and SD-004, challenge 9/11 within 4000 attempts vs 10/11 full and 2/11 primitive. Full enumeration 6516 vs 19630 attempts; 11 lifecycle checks executed. No independent review.",
+  "reproduce": "node experiments/convergence-007/run.cjs; compare result.json. node dictionary/test.cjs. Inspect dictionary/registry.json and dictionary/index.html.",
+  "limits": "Exact known-target reachability, not observation-driven discovery; synthetic same-investigator workloads, enumeration order dependent, no equal primitive-cost or runtime claim. Two selected operators lose specialized targets. Registry selection is experimental, not authority or admission; no persistent event service, signature verification or native donor execution.",
+  "rights": "Original synthetic artifacts contributed for owner review; public redistribution terms require owner confirmation."
+}
