@@ -1,0 +1,1016 @@
+{
+  "schema": "fieldwork.operator-relations.v1",
+  "status": "HELD_EXPERIMENTAL",
+  "contract": "Explicit experimental lift T_p(x,y,z,q)=(x,y,z+p(x,y,z,q),q). x,y,q fixed across composition; x,y,z integers, q binary. Source scalar polynomial is not itself a state transition. Lifts are proposed, not inferred dynamics. All six are affine in z with integer constant slope. Canonical map a*z+b(x,y,q); b has degree <=1 in q.",
+  "source": {
+    "path": "dictionary/registry.json",
+    "blob": "3c47b416445edc4409c55b52fe6843847089f337"
+  },
+  "ops": [
+    {
+      "id": "SD-001@1",
+      "name": "bilinear coupling",
+      "expression": "(x*y)",
+      "a": 1,
+      "b": [
+        [
+          "1,1,0",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "SD-002@1",
+      "name": "compound gain",
+      "expression": "(x+(x*y))",
+      "a": 1,
+      "b": [
+        [
+          "1,0,0",
+          1
+        ],
+        [
+          "1,1,0",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "SD-003@1",
+      "name": "signed residual",
+      "expression": "((x*y)-z)",
+      "a": 0,
+      "b": [
+        [
+          "1,1,0",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "SD-004@1",
+      "name": "quadratic feedback",
+      "expression": "(z+(x*x))",
+      "a": 2,
+      "b": [
+        [
+          "2,0,0",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "SD-005@1",
+      "name": "conditional route coupling",
+      "expression": "(x*(y*q))",
+      "a": 1,
+      "b": [
+        [
+          "1,1,1",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "SD-006@1",
+      "name": "unmodeled sensor offset or physical offset",
+      "expression": "(1+(x*y))",
+      "a": 1,
+      "b": [
+        [
+          "0,0,0",
+          1
+        ],
+        [
+          "1,1,0",
+          1
+        ]
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "first": "SD-001@1",
+      "second": "SD-001@1",
+      "commutes": true,
+      "firstThenSecond": {
+        "a": 1,
+        "b": [
+          [
+            "1,1,0",
+            2
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 1,
+        "b": [
+          [
+            "1,1,0",
+            2
+          ]
+        ]
+      },
+      "delta": [],
+      "witness": null,
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-001@1",
+      "second": "SD-002@1",
+      "commutes": true,
+      "firstThenSecond": {
+        "a": 1,
+        "b": [
+          [
+            "1,0,0",
+            1
+          ],
+          [
+            "1,1,0",
+            2
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 1,
+        "b": [
+          [
+            "1,0,0",
+            1
+          ],
+          [
+            "1,1,0",
+            2
+          ]
+        ]
+      },
+      "delta": [],
+      "witness": null,
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-001@1",
+      "second": "SD-003@1",
+      "commutes": false,
+      "firstThenSecond": {
+        "a": 0,
+        "b": [
+          [
+            "1,1,0",
+            1
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 0,
+        "b": [
+          [
+            "1,1,0",
+            2
+          ]
+        ]
+      },
+      "delta": [
+        [
+          "1,1,0",
+          -1
+        ]
+      ],
+      "witness": {
+        "input": {
+          "x": -2,
+          "y": -2,
+          "z": -2,
+          "q": 0
+        },
+        "firstThenSecond": 4,
+        "secondThenFirst": 8
+      },
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-001@1",
+      "second": "SD-004@1",
+      "commutes": false,
+      "firstThenSecond": {
+        "a": 2,
+        "b": [
+          [
+            "1,1,0",
+            2
+          ],
+          [
+            "2,0,0",
+            1
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 2,
+        "b": [
+          [
+            "1,1,0",
+            1
+          ],
+          [
+            "2,0,0",
+            1
+          ]
+        ]
+      },
+      "delta": [
+        [
+          "1,1,0",
+          1
+        ]
+      ],
+      "witness": {
+        "input": {
+          "x": -2,
+          "y": -2,
+          "z": -2,
+          "q": 0
+        },
+        "firstThenSecond": 8,
+        "secondThenFirst": 4
+      },
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-001@1",
+      "second": "SD-005@1",
+      "commutes": true,
+      "firstThenSecond": {
+        "a": 1,
+        "b": [
+          [
+            "1,1,0",
+            1
+          ],
+          [
+            "1,1,1",
+            1
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 1,
+        "b": [
+          [
+            "1,1,0",
+            1
+          ],
+          [
+            "1,1,1",
+            1
+          ]
+        ]
+      },
+      "delta": [],
+      "witness": null,
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-001@1",
+      "second": "SD-006@1",
+      "commutes": true,
+      "firstThenSecond": {
+        "a": 1,
+        "b": [
+          [
+            "0,0,0",
+            1
+          ],
+          [
+            "1,1,0",
+            2
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 1,
+        "b": [
+          [
+            "0,0,0",
+            1
+          ],
+          [
+            "1,1,0",
+            2
+          ]
+        ]
+      },
+      "delta": [],
+      "witness": null,
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-002@1",
+      "second": "SD-002@1",
+      "commutes": true,
+      "firstThenSecond": {
+        "a": 1,
+        "b": [
+          [
+            "1,0,0",
+            2
+          ],
+          [
+            "1,1,0",
+            2
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 1,
+        "b": [
+          [
+            "1,0,0",
+            2
+          ],
+          [
+            "1,1,0",
+            2
+          ]
+        ]
+      },
+      "delta": [],
+      "witness": null,
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-002@1",
+      "second": "SD-003@1",
+      "commutes": false,
+      "firstThenSecond": {
+        "a": 0,
+        "b": [
+          [
+            "1,1,0",
+            1
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 0,
+        "b": [
+          [
+            "1,0,0",
+            1
+          ],
+          [
+            "1,1,0",
+            2
+          ]
+        ]
+      },
+      "delta": [
+        [
+          "1,0,0",
+          -1
+        ],
+        [
+          "1,1,0",
+          -1
+        ]
+      ],
+      "witness": {
+        "input": {
+          "x": -2,
+          "y": -2,
+          "z": -2,
+          "q": 0
+        },
+        "firstThenSecond": 4,
+        "secondThenFirst": 6
+      },
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-002@1",
+      "second": "SD-004@1",
+      "commutes": false,
+      "firstThenSecond": {
+        "a": 2,
+        "b": [
+          [
+            "1,0,0",
+            2
+          ],
+          [
+            "1,1,0",
+            2
+          ],
+          [
+            "2,0,0",
+            1
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 2,
+        "b": [
+          [
+            "1,0,0",
+            1
+          ],
+          [
+            "1,1,0",
+            1
+          ],
+          [
+            "2,0,0",
+            1
+          ]
+        ]
+      },
+      "delta": [
+        [
+          "1,0,0",
+          1
+        ],
+        [
+          "1,1,0",
+          1
+        ]
+      ],
+      "witness": {
+        "input": {
+          "x": -2,
+          "y": -2,
+          "z": -2,
+          "q": 0
+        },
+        "firstThenSecond": 4,
+        "secondThenFirst": 2
+      },
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-002@1",
+      "second": "SD-005@1",
+      "commutes": true,
+      "firstThenSecond": {
+        "a": 1,
+        "b": [
+          [
+            "1,0,0",
+            1
+          ],
+          [
+            "1,1,0",
+            1
+          ],
+          [
+            "1,1,1",
+            1
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 1,
+        "b": [
+          [
+            "1,0,0",
+            1
+          ],
+          [
+            "1,1,0",
+            1
+          ],
+          [
+            "1,1,1",
+            1
+          ]
+        ]
+      },
+      "delta": [],
+      "witness": null,
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-002@1",
+      "second": "SD-006@1",
+      "commutes": true,
+      "firstThenSecond": {
+        "a": 1,
+        "b": [
+          [
+            "0,0,0",
+            1
+          ],
+          [
+            "1,0,0",
+            1
+          ],
+          [
+            "1,1,0",
+            2
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 1,
+        "b": [
+          [
+            "0,0,0",
+            1
+          ],
+          [
+            "1,0,0",
+            1
+          ],
+          [
+            "1,1,0",
+            2
+          ]
+        ]
+      },
+      "delta": [],
+      "witness": null,
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-003@1",
+      "second": "SD-003@1",
+      "commutes": true,
+      "firstThenSecond": {
+        "a": 0,
+        "b": [
+          [
+            "1,1,0",
+            1
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 0,
+        "b": [
+          [
+            "1,1,0",
+            1
+          ]
+        ]
+      },
+      "delta": [],
+      "witness": null,
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-003@1",
+      "second": "SD-004@1",
+      "commutes": false,
+      "firstThenSecond": {
+        "a": 0,
+        "b": [
+          [
+            "1,1,0",
+            2
+          ],
+          [
+            "2,0,0",
+            1
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 0,
+        "b": [
+          [
+            "1,1,0",
+            1
+          ]
+        ]
+      },
+      "delta": [
+        [
+          "1,1,0",
+          1
+        ],
+        [
+          "2,0,0",
+          1
+        ]
+      ],
+      "witness": {
+        "input": {
+          "x": -2,
+          "y": -2,
+          "z": -2,
+          "q": 0
+        },
+        "firstThenSecond": 12,
+        "secondThenFirst": 4
+      },
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-003@1",
+      "second": "SD-005@1",
+      "commutes": false,
+      "firstThenSecond": {
+        "a": 0,
+        "b": [
+          [
+            "1,1,0",
+            1
+          ],
+          [
+            "1,1,1",
+            1
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 0,
+        "b": [
+          [
+            "1,1,0",
+            1
+          ]
+        ]
+      },
+      "delta": [
+        [
+          "1,1,1",
+          1
+        ]
+      ],
+      "witness": {
+        "input": {
+          "x": -2,
+          "y": -2,
+          "z": -2,
+          "q": 1
+        },
+        "firstThenSecond": 8,
+        "secondThenFirst": 4
+      },
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-003@1",
+      "second": "SD-006@1",
+      "commutes": false,
+      "firstThenSecond": {
+        "a": 0,
+        "b": [
+          [
+            "0,0,0",
+            1
+          ],
+          [
+            "1,1,0",
+            2
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 0,
+        "b": [
+          [
+            "1,1,0",
+            1
+          ]
+        ]
+      },
+      "delta": [
+        [
+          "0,0,0",
+          1
+        ],
+        [
+          "1,1,0",
+          1
+        ]
+      ],
+      "witness": {
+        "input": {
+          "x": -2,
+          "y": -2,
+          "z": -2,
+          "q": 0
+        },
+        "firstThenSecond": 9,
+        "secondThenFirst": 4
+      },
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-004@1",
+      "second": "SD-004@1",
+      "commutes": true,
+      "firstThenSecond": {
+        "a": 4,
+        "b": [
+          [
+            "2,0,0",
+            3
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 4,
+        "b": [
+          [
+            "2,0,0",
+            3
+          ]
+        ]
+      },
+      "delta": [],
+      "witness": null,
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-004@1",
+      "second": "SD-005@1",
+      "commutes": false,
+      "firstThenSecond": {
+        "a": 2,
+        "b": [
+          [
+            "1,1,1",
+            1
+          ],
+          [
+            "2,0,0",
+            1
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 2,
+        "b": [
+          [
+            "1,1,1",
+            2
+          ],
+          [
+            "2,0,0",
+            1
+          ]
+        ]
+      },
+      "delta": [
+        [
+          "1,1,1",
+          -1
+        ]
+      ],
+      "witness": {
+        "input": {
+          "x": -2,
+          "y": -2,
+          "z": -2,
+          "q": 1
+        },
+        "firstThenSecond": 4,
+        "secondThenFirst": 8
+      },
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-004@1",
+      "second": "SD-006@1",
+      "commutes": false,
+      "firstThenSecond": {
+        "a": 2,
+        "b": [
+          [
+            "0,0,0",
+            1
+          ],
+          [
+            "1,1,0",
+            1
+          ],
+          [
+            "2,0,0",
+            1
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 2,
+        "b": [
+          [
+            "0,0,0",
+            2
+          ],
+          [
+            "1,1,0",
+            2
+          ],
+          [
+            "2,0,0",
+            1
+          ]
+        ]
+      },
+      "delta": [
+        [
+          "0,0,0",
+          -1
+        ],
+        [
+          "1,1,0",
+          -1
+        ]
+      ],
+      "witness": {
+        "input": {
+          "x": -2,
+          "y": -2,
+          "z": -2,
+          "q": 0
+        },
+        "firstThenSecond": 5,
+        "secondThenFirst": 10
+      },
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-005@1",
+      "second": "SD-005@1",
+      "commutes": true,
+      "firstThenSecond": {
+        "a": 1,
+        "b": [
+          [
+            "1,1,1",
+            2
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 1,
+        "b": [
+          [
+            "1,1,1",
+            2
+          ]
+        ]
+      },
+      "delta": [],
+      "witness": null,
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-005@1",
+      "second": "SD-006@1",
+      "commutes": true,
+      "firstThenSecond": {
+        "a": 1,
+        "b": [
+          [
+            "0,0,0",
+            1
+          ],
+          [
+            "1,1,0",
+            1
+          ],
+          [
+            "1,1,1",
+            1
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 1,
+        "b": [
+          [
+            "0,0,0",
+            1
+          ],
+          [
+            "1,1,0",
+            1
+          ],
+          [
+            "1,1,1",
+            1
+          ]
+        ]
+      },
+      "delta": [],
+      "witness": null,
+      "mutualInverse": false
+    },
+    {
+      "first": "SD-006@1",
+      "second": "SD-006@1",
+      "commutes": true,
+      "firstThenSecond": {
+        "a": 1,
+        "b": [
+          [
+            "0,0,0",
+            2
+          ],
+          [
+            "1,1,0",
+            2
+          ]
+        ]
+      },
+      "secondThenFirst": {
+        "a": 1,
+        "b": [
+          [
+            "0,0,0",
+            2
+          ],
+          [
+            "1,1,0",
+            2
+          ]
+        ]
+      },
+      "delta": [],
+      "witness": null,
+      "mutualInverse": false
+    }
+  ],
+  "information": [
+    {
+      "id": "SD-001@1",
+      "classification": "INTEGER_BIJECTION",
+      "inverse": "z=(output-b(x,y,q))/1",
+      "imageCondition": "(output-b) divisible by 1",
+      "roundTrips": 250,
+      "collision": null,
+      "unreachableExample": null
+    },
+    {
+      "id": "SD-002@1",
+      "classification": "INTEGER_BIJECTION",
+      "inverse": "z=(output-b(x,y,q))/1",
+      "imageCondition": "(output-b) divisible by 1",
+      "roundTrips": 250,
+      "collision": null,
+      "unreachableExample": null
+    },
+    {
+      "id": "SD-003@1",
+      "classification": "ERASES_Z",
+      "inverse": null,
+      "imageCondition": "output=b",
+      "roundTrips": 0,
+      "collision": {
+        "first": {
+          "x": 2,
+          "y": 3,
+          "z": 1,
+          "q": 1
+        },
+        "second": {
+          "x": 2,
+          "y": 3,
+          "z": 2,
+          "q": 1
+        },
+        "output": 6
+      },
+      "unreachableExample": null
+    },
+    {
+      "id": "SD-004@1",
+      "classification": "INJECTIVE_NOT_SURJECTIVE_ON_Z",
+      "inverse": "z=(output-b(x,y,q))/2",
+      "imageCondition": "(output-b) divisible by 2",
+      "roundTrips": 250,
+      "collision": null,
+      "unreachableExample": {
+        "context": {
+          "x": 2,
+          "y": 3,
+          "z": 1,
+          "q": 1
+        },
+        "output": 5
+      }
+    },
+    {
+      "id": "SD-005@1",
+      "classification": "INTEGER_BIJECTION",
+      "inverse": "z=(output-b(x,y,q))/1",
+      "imageCondition": "(output-b) divisible by 1",
+      "roundTrips": 250,
+      "collision": null,
+      "unreachableExample": null
+    },
+    {
+      "id": "SD-006@1",
+      "classification": "INTEGER_BIJECTION",
+      "inverse": "z=(output-b(x,y,q))/1",
+      "imageCondition": "(output-b) divisible by 1",
+      "roundTrips": 250,
+      "collision": null,
+      "unreachableExample": null
+    }
+  ],
+  "limits": "Exact finite-word reachability under declared lift, not physical simulation or proof about the source scalar operators' intrinsic commutation. Integer inverse conditional on image. Synthetic investigator-selected targets and deterministic enumeration order; composition attempts not runtime, storage or total compute. No independent review or native donor execution."
+}
