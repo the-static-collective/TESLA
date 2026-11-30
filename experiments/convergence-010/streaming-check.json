@@ -1,0 +1,247 @@
+{
+  "schema": "fieldwork.convergence-010.streaming-crosscheck.v1",
+  "status": "EXECUTED_SYNTHETIC_HELD",
+  "fixtures": [
+    {
+      "context": {
+        "name": "nondegenerate",
+        "x": 2,
+        "y": 3,
+        "q": 1
+      },
+      "primaryStreamingRankChecks": 62208,
+      "backupMixedFaultChecks": 62208,
+      "validAlternatePrimaryConflicts": 62197,
+      "singletonHistoryCases": 11,
+      "example": {
+        "schema": "fieldwork.hybrid-witness-example.v1",
+        "status": "SIMULATED_UNAUTHENTICATED",
+        "context": {
+          "name": "nondegenerate",
+          "x": 2,
+          "y": 3,
+          "q": 1
+        },
+        "endpoint": 26,
+        "horizon": 5,
+        "checkpointTime": 2,
+        "primaryRank": "1015",
+        "primaryRankScheme": "convergence-009 streaming predecessor-block ordering",
+        "custody": [
+          {
+            "slot": 0,
+            "claimedCustodian": "synthetic-holder-1",
+            "value": 0,
+            "field": 521,
+            "role": "prefix-index",
+            "availableAt": 2
+          },
+          {
+            "slot": 1,
+            "claimedCustodian": "synthetic-holder-2",
+            "value": 1,
+            "field": 521,
+            "role": "suffix-index",
+            "availableAt": 5
+          },
+          {
+            "slot": 2,
+            "claimedCustodian": "synthetic-holder-3",
+            "value": 1,
+            "field": 521,
+            "role": "parity",
+            "availableAt": 5
+          },
+          {
+            "slot": 3,
+            "claimedCustodian": "synthetic-holder-4",
+            "value": 2,
+            "field": 521,
+            "role": "parity",
+            "availableAt": 5
+          },
+          {
+            "slot": 4,
+            "claimedCustodian": "synthetic-holder-5",
+            "value": 3,
+            "field": 521,
+            "role": "parity",
+            "availableAt": 5
+          }
+        ],
+        "modelRef": "experiments/convergence-009/result.json",
+        "truth": {
+          "initial": -4,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "context": {
+        "name": "degenerate",
+        "x": 0,
+        "y": 2,
+        "q": 0
+      },
+      "primaryStreamingRankChecks": 62208,
+      "backupMixedFaultChecks": 62208,
+      "validAlternatePrimaryConflicts": 62184,
+      "singletonHistoryCases": 24,
+      "example": {
+        "schema": "fieldwork.hybrid-witness-example.v1",
+        "status": "SIMULATED_UNAUTHENTICATED",
+        "context": {
+          "name": "degenerate",
+          "x": 0,
+          "y": 2,
+          "q": 0
+        },
+        "endpoint": -4,
+        "horizon": 5,
+        "checkpointTime": 2,
+        "primaryRank": "416",
+        "primaryRankScheme": "convergence-009 streaming predecessor-block ordering",
+        "custody": [
+          {
+            "slot": 0,
+            "claimedCustodian": "synthetic-holder-1",
+            "value": 0,
+            "field": 521,
+            "role": "prefix-index",
+            "availableAt": 2
+          },
+          {
+            "slot": 1,
+            "claimedCustodian": "synthetic-holder-2",
+            "value": 1,
+            "field": 521,
+            "role": "suffix-index",
+            "availableAt": 5
+          },
+          {
+            "slot": 2,
+            "claimedCustodian": "synthetic-holder-3",
+            "value": 1,
+            "field": 521,
+            "role": "parity",
+            "availableAt": 5
+          },
+          {
+            "slot": 3,
+            "claimedCustodian": "synthetic-holder-4",
+            "value": 2,
+            "field": 521,
+            "role": "parity",
+            "availableAt": 5
+          },
+          {
+            "slot": 4,
+            "claimedCustodian": "synthetic-holder-5",
+            "value": 3,
+            "field": 521,
+            "role": "parity",
+            "availableAt": 5
+          }
+        ],
+        "modelRef": "experiments/convergence-009/result.json",
+        "truth": {
+          "initial": -4,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "context": {
+        "name": "signed context transfer",
+        "x": 1,
+        "y": -2,
+        "q": 0
+      },
+      "primaryStreamingRankChecks": 62208,
+      "backupMixedFaultChecks": 62208,
+      "validAlternatePrimaryConflicts": 62204,
+      "singletonHistoryCases": 4,
+      "example": {
+        "schema": "fieldwork.hybrid-witness-example.v1",
+        "status": "SIMULATED_UNAUTHENTICATED",
+        "context": {
+          "name": "signed context transfer",
+          "x": 1,
+          "y": -2,
+          "q": 0
+        },
+        "endpoint": -13,
+        "horizon": 5,
+        "checkpointTime": 2,
+        "primaryRank": "226",
+        "primaryRankScheme": "convergence-009 streaming predecessor-block ordering",
+        "custody": [
+          {
+            "slot": 0,
+            "claimedCustodian": "synthetic-holder-1",
+            "value": 0,
+            "field": 521,
+            "role": "prefix-index",
+            "availableAt": 2
+          },
+          {
+            "slot": 1,
+            "claimedCustodian": "synthetic-holder-2",
+            "value": 1,
+            "field": 521,
+            "role": "suffix-index",
+            "availableAt": 5
+          },
+          {
+            "slot": 2,
+            "claimedCustodian": "synthetic-holder-3",
+            "value": 1,
+            "field": 521,
+            "role": "parity",
+            "availableAt": 5
+          },
+          {
+            "slot": 3,
+            "claimedCustodian": "synthetic-holder-4",
+            "value": 2,
+            "field": 521,
+            "role": "parity",
+            "availableAt": 5
+          },
+          {
+            "slot": 4,
+            "claimedCustodian": "synthetic-holder-5",
+            "value": 3,
+            "field": 521,
+            "role": "parity",
+            "availableAt": 5
+          }
+        ],
+        "modelRef": "experiments/convergence-009/result.json",
+        "truth": {
+          "initial": -4,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        }
+      }
+    }
+  ],
+  "limits": "Exact streaming rank ordering from 009, distinct from first benchmark's endpoint-index ordering. Each history tested with one representative mixed fault and alternate valid primary rank where one exists. Conflict comparison is mathematical, not authentication. Holder labels are simulated and no actual signatures, network custody or durable append-only chain exists."
+}
