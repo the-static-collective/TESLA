@@ -1,0 +1,339 @@
+{
+  "schema": "fieldwork.convergence-010.v1",
+  "status": "FINITE_SYNTHETIC_HYBRID_WITNESS_HELD",
+  "contract": "Known trusted model/context/endpoint/horizon; time-2 prefix checkpoint globally indexed over 288 prefixes; endpoint-conditioned suffix word rank from time 2 to 5; independent simulated custody of systematic code [a,b,a+b,a+2b,a+3b] modulo prime 521. Full-history endpoint-conditioned primary rank retained separately. One known erasure and one arbitrary field-symbol replacement in backup, trusted record identity and framing. Conflict with valid primary -> HOLD; fewer than four shards -> HOLD under this fault contract. No cryptographic authentication or actual distribution.",
+  "field": 521,
+  "rows": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "fixtures": [
+    {
+      "context": {
+        "name": "nondegenerate",
+        "x": 2,
+        "y": 3,
+        "q": 1
+      },
+      "histories": 62208,
+      "checkpoints": 288,
+      "midStates": 24,
+      "primaryMeanBits": 11.05296746399177,
+      "suffixMeanBits": 3.4456822273662553,
+      "checkpointAndSuffixMeanBits": 12.445682227366255,
+      "protectedBackupBits": 50,
+      "clean": 62208,
+      "representativeMixedFaultCases": 1244160,
+      "allNonzeroFaultValuesSampleCases": 10400,
+      "primaryMissingRecovered": 1244160,
+      "primaryAgreementChecks": 62208,
+      "conflictChecks": 1,
+      "sample": {
+        "endpoint": 26,
+        "prefixIndex": 0,
+        "suffixIndex": 1,
+        "primaryRank": 1,
+        "primaryBits": 11,
+        "history": {
+          "initial": -4,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        "shards": [
+          0,
+          1,
+          1,
+          2,
+          3
+        ]
+      },
+      "outside": {
+        "endpoint": 26,
+        "truth": {
+          "initial": -4,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "alternative": {
+          "initial": -4,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        "original": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "received": [
+          0,
+          1,
+          1,
+          2,
+          0
+        ],
+        "changed": [
+          1,
+          2,
+          3
+        ],
+        "withoutPrimary": {
+          "state": "RECOVERED_WITHIN_FAULT_MODEL",
+          "history": {
+            "initial": -4,
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              4
+            ]
+          }
+        },
+        "withIntactPrimary": {
+          "state": "HOLD_CONFLICT"
+        }
+      }
+    },
+    {
+      "context": {
+        "name": "degenerate",
+        "x": 0,
+        "y": 2,
+        "q": 0
+      },
+      "histories": 62208,
+      "checkpoints": 288,
+      "midStates": 20,
+      "primaryMeanBits": 13.207786779835391,
+      "suffixMeanBits": 6.112155992798354,
+      "checkpointAndSuffixMeanBits": 15.112155992798353,
+      "protectedBackupBits": 50,
+      "clean": 62208,
+      "representativeMixedFaultCases": 1244160,
+      "allNonzeroFaultValuesSampleCases": 10400,
+      "primaryMissingRecovered": 1244160,
+      "primaryAgreementChecks": 62208,
+      "conflictChecks": 1,
+      "sample": {
+        "endpoint": -4,
+        "prefixIndex": 0,
+        "suffixIndex": 1,
+        "primaryRank": 1,
+        "primaryBits": 11,
+        "history": {
+          "initial": -4,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "shards": [
+          0,
+          1,
+          1,
+          2,
+          3
+        ]
+      },
+      "outside": {
+        "endpoint": -4,
+        "truth": {
+          "initial": -4,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "alternative": {
+          "initial": -4,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "original": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "received": [
+          0,
+          1,
+          1,
+          2,
+          0
+        ],
+        "changed": [
+          1,
+          2,
+          3
+        ],
+        "withoutPrimary": {
+          "state": "RECOVERED_WITHIN_FAULT_MODEL",
+          "history": {
+            "initial": -4,
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        "withIntactPrimary": {
+          "state": "HOLD_CONFLICT"
+        }
+      }
+    },
+    {
+      "context": {
+        "name": "signed context transfer",
+        "x": 1,
+        "y": -2,
+        "q": 0
+      },
+      "histories": 62208,
+      "checkpoints": 288,
+      "midStates": 21,
+      "primaryMeanBits": 12.523083847736626,
+      "suffixMeanBits": 4.988072273662551,
+      "checkpointAndSuffixMeanBits": 13.988072273662551,
+      "protectedBackupBits": 50,
+      "clean": 62208,
+      "representativeMixedFaultCases": 1244160,
+      "allNonzeroFaultValuesSampleCases": 10400,
+      "primaryMissingRecovered": 1244160,
+      "primaryAgreementChecks": 62208,
+      "conflictChecks": 1,
+      "sample": {
+        "endpoint": -13,
+        "prefixIndex": 0,
+        "suffixIndex": 1,
+        "primaryRank": 1,
+        "primaryBits": 10,
+        "history": {
+          "initial": -4,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        "shards": [
+          0,
+          1,
+          1,
+          2,
+          3
+        ]
+      },
+      "outside": {
+        "endpoint": -13,
+        "truth": {
+          "initial": -4,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "alternative": {
+          "initial": -4,
+          "word": [
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        "original": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "received": [
+          0,
+          1,
+          1,
+          2,
+          0
+        ],
+        "changed": [
+          1,
+          2,
+          3
+        ],
+        "withoutPrimary": {
+          "state": "RECOVERED_WITHIN_FAULT_MODEL",
+          "history": {
+            "initial": -4,
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              5
+            ]
+          }
+        },
+        "withIntactPrimary": {
+          "state": "HOLD_CONFLICT"
+        }
+      }
+    }
+  ]
+}
