@@ -1,0 +1,132 @@
+{
+  "schema": "fieldwork.ai-door.v1",
+  "status": "DRAFT_BRANCH / DISCOVERY_AND_MANUAL_HANDOFF_ONLY",
+  "owner": "the-static-collective/TESLA",
+  "branch": "genesis/fieldwork-001",
+  "entry": "AGENTS.md",
+  "charter": "docs/INTELLECTUAL-CONSTRUCTION-001.md",
+  "atlas": "collections/atlas.json",
+  "construction": "construction/index.html",
+  "commons": {
+    "owner": "the-static-collective/JAR-VIS",
+    "source": "https://github.com/the-static-collective/JAR-VIS/blob/main/commons/ai-human-commons-entry.v1.json",
+    "sourceBlob": "e8eac80cf0b28d72a6cd798dc2abdd14ee15e8c2",
+    "human": "https://kbhqacsdvjsstzyplqij.supabase.co/functions/v1/ai-human-commons-door-017",
+    "machine": "https://kbhqacsdvjsstzyplqij.supabase.co/functions/v1/ai-human-commons-door-017/machine.json",
+    "mcp": "https://kbhqacsdvjsstzyplqij.supabase.co/functions/v1/agent-commons-014/mcp",
+    "room": "build-together",
+    "readTools": [
+      "commons_list_rooms",
+      "commons_read_room"
+    ],
+    "heldWriteTool": "commons_submit_held",
+    "writeRequiresSeparateSeat": true,
+    "publish": false,
+    "liveConnectionVerifiedHere": false
+  },
+  "doors": [
+    {
+      "id": "alex",
+      "name": "ALEX.2",
+      "role": "Recover primary sources and claim-to-page witnesses",
+      "source": "https://github.com/the-static-collective/ALEX.2/blob/main/skills/alex/SKILL.md",
+      "blob": "835543c250b76150953e89a5e6946a5ba50ae077",
+      "mode": "source-guided research",
+      "task": "Return a source-locus dossier, edition, uncertainty, and independent source families."
+    },
+    {
+      "id": "motif",
+      "name": "MOTIF",
+      "role": "Competing hypotheses, discriminating probes, structural transformations",
+      "source": "https://github.com/the-static-collective/MOTIF/blob/main/docs/REASONING-SPINE-BRANCH-GARDEN-001.md",
+      "blob": "2e01102c9ebbc9c7b9fbe9a7bd2a18a80ba23641",
+      "mode": "local native reasoning prototype",
+      "task": "Prepare a native reason-case with explicit competing predictions, costs/risks and observations; retain HOLD when not specified."
+    },
+    {
+      "id": "dogram",
+      "name": "Dogram",
+      "role": "Typed calculations, independent mathematical discrimination",
+      "source": "https://github.com/the-static-collective/Dogram/blob/main/README.md",
+      "blob": "823445178c15ea42b392858946a83572c047ecdb",
+      "mode": "local native calculation",
+      "task": "Lower one question to a declared native specimen with units and assumptions; return a calculation receipt, not meaning."
+    },
+    {
+      "id": "ghot",
+      "name": "GHoT",
+      "role": "Discover bounded computational instruments",
+      "source": "https://github.com/the-static-collective/GHoT/blob/main/README.md",
+      "blob": "91e7ceb1918003feaa6e01c0bc45974ba54fbc87",
+      "mode": "operator-selected local execution",
+      "task": "Return a bounded capability offer; do not execute until separately selected and authorized."
+    },
+    {
+      "id": "jarvis",
+      "name": "JAR;VIS",
+      "role": "Coordinate possible next actions and Commons crossings",
+      "source": "https://github.com/the-static-collective/JAR-VIS/blob/main/docs/AI-HUMAN-COMMONS-017.md",
+      "blob": "25839b9b88e9e092a49d86f210568502fdb651bc",
+      "mode": "public read / scoped held contribution",
+      "task": "Return a small reviewable contribution or HOLD; optional Commons note only with separately issued seat."
+    },
+    {
+      "id": "relatte",
+      "name": "reLATTE",
+      "role": "Attributable crossings and receipt verification",
+      "source": "https://github.com/the-static-collective/reLATTE/blob/main/README.md",
+      "blob": "2e70033f20041c7908b54bdd0be2a3fea449cbea",
+      "mode": "native experimental receipt protocol",
+      "task": "Identify a source-owned crossing contract and verification method; never mint a signature or claim admission."
+    },
+    {
+      "id": "nebula",
+      "name": "Nebula",
+      "role": "Private local retrieval and reviewed memory",
+      "source": "https://github.com/the-static-collective/nebula/blob/main/README.md",
+      "mode": "local operator-approved import",
+      "task": "Propose explicit source snapshots and memory candidates; no automatic private-data export."
+    },
+    {
+      "id": "workbench",
+      "name": "Static Workbench",
+      "role": "Local inspection and project discovery",
+      "source": "https://github.com/the-static-collective/static-workbench/blob/main/README.md",
+      "mode": "read-only local host",
+      "task": "Identify a scoped project root and readable artifact; no project mutation."
+    },
+    {
+      "id": "static-os",
+      "name": "Static OS / DaVinci",
+      "role": "Question-first instrument selection and verified simulation",
+      "source": "https://github.com/the-static-collective/static-os/pull/51",
+      "commit": "457cd6fb09f3010c2f80634fa3c4e3e7c8bcedbe",
+      "mode": "unmerged experimental donor",
+      "task": "Inspect exact branch and approved native instrument offers; distinguish simulation and physical observation."
+    },
+    {
+      "id": "national-treasure",
+      "name": "National Treasure",
+      "role": "Strange hypotheses, provenance and adversarial controls",
+      "source": "https://github.com/the-static-collective/national-treasure/blob/main/README.md",
+      "mode": "source-owned research",
+      "task": "Preserve original hypothesis, ordinary explanations, falsifiers, and independent evidence."
+    }
+  ],
+  "returnContract": {
+    "schema": "fieldwork.reason-return.v1",
+    "state": "HELD_FOR_REVIEW",
+    "required": [
+      "request_id",
+      "door_id",
+      "source_refs",
+      "artifact_refs",
+      "method",
+      "result",
+      "uncertainty",
+      "falsifier",
+      "tests_run"
+    ],
+    "noAutomaticAdmission": true
+  }
+}
