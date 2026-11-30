@@ -1,0 +1,21 @@
+{
+  "schema": "fieldwork.capability.v1",
+  "id": "kairos-unreliable-witness-004",
+  "created": "2026-11-30T00:00:00Z",
+  "title": "Fault-budget anticipatory observation",
+  "author": "FIELDWORK assistant experiment",
+  "version": "1",
+  "scope": "Known finite legal-history ensemble, exact trusted endpoint, at most one arbitrary replacement of a selected scalar interior receipt. Adaptive mask chosen before current values using previous receipts only.",
+  "tags": [
+    "calculation",
+    "simulation",
+    "memory",
+    "provenance",
+    "replication"
+  ],
+  "method": "Keep each history with at most one mismatch, recording its remaining fault budget. For each surviving pair sharing endpoint, require selected current distance plus all future available distance to exceed their combined remaining budgets. Choose a minimum-cardinality mask satisfying all pair constraints. Enumerate observation branches; at endpoint require unique compatible history.",
+  "evidence": "https://github.com/the-static-collective/TESLA/blob/genesis/fieldwork-001/experiments/convergence-004/result.json — 1744 clean histories, 79430 single-error history/transcript classes, 732109 pair viability checks, no terminal ambiguity under declared model. Uniform clean mean reads 13.807692,20.566116,24.415225 vs any-fixed lower bounds 15,25,30.",
+  "reproduce": "Run node experiments/convergence-004/run.cjs; compare JSON with result.json. Inspect README.md for exact invariant, error equivalence classes and limits.",
+  "limits": "Exponential enumeration; known rule and horizon, exact scalar values, trusted endpoint, only one scalar replacement. No guarantees for multiple/correlated faults, omissions, uncertain endpoints, hidden histories or malicious model manipulation. Error classes are not a probability sample. Scalar read count excludes compute and storage overhead. No independent investigator or live donor execution.",
+  "rights": "Original synthetic artifacts contributed for repository owner review; public redistribution terms require owner confirmation."
+}
