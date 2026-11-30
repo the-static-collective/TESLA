@@ -1,0 +1,21 @@
+{
+  "schema": "fieldwork.capability.v1",
+  "id": "living-witness-010",
+  "created": "2026-11-30T00:00:00Z",
+  "title": "Hybrid history rank and fault-tolerant checkpoint custody",
+  "author": "FIELDWORK assistant experiment",
+  "version": "1",
+  "scope": "Known finite five-operation history model from 009, eight possible initial states, trusted endpoint/context/horizon and shard identities. Recover from one erased and one replaced backup field symbol, even if primary absent.",
+  "tags": [
+    "calculation",
+    "simulation",
+    "memory",
+    "provenance",
+    "replication"
+  ],
+  "method": "Independently encode time-two prefix index and endpoint-conditioned suffix index. Protect the pair with a systematic [5,2,4] linear code over F_521. Decode by candidate pairs and <=1 mismatch; require four present shards. Compare decoded backup with any available decoded primary history; HOLD on conflict or insufficient evidence. Cross-check actual 009 streaming predecessor-block rank against backup.",
+  "evidence": "https://github.com/the-static-collective/TESLA/blob/genesis/fieldwork-001/experiments/convergence-010/result.json — 186624 histories, 3732480 representative mixed-fault cases, 31200 all-error-value sample cases. https://github.com/the-static-collective/TESLA/blob/genesis/fieldwork-001/experiments/convergence-010/streaming-check.json — 186624 exact streaming primary checks, 186624 additional mixed-fault checks, 186585 valid alternate primary conflicts. Three out-of-budget silent wrong-recovery witnesses with missing primary.",
+  "reproduce": "node experiments/convergence-010/run.cjs; compare result.json. node experiments/convergence-010/streaming-check.cjs; compare streaming-check.json. Inspect README.md.",
+  "limits": "Synthetic independent-slot fault model; no actual independent custodians, signatures, trusted time, native reLATTE execution or correlated-failure guarantee. Trusted model and endpoint required. Backup 50 payload bits plus primary and metadata, not a storage-efficiency improvement. Conflicting primary leads HOLD not automatic adjudication. Three corrupt shards can fool decoder if primary absent. No compulsory retention.",
+  "rights": "Original synthetic artifacts contributed for repository owner review; redistribution terms require owner confirmation."
+}
