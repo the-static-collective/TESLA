@@ -1,0 +1,60 @@
+{
+  "schema": "static-collective.whole.v0",
+  "identity": "TESLA / FIELDWORK",
+  "status": "candidate-local-workshop",
+  "entry": "index.html",
+  "sourceBranch": "genesis/fieldwork-001",
+  "sourceCommit": "978ceedf8070660eb44ad0de214c824d1f3735f9",
+  "runtime": "Modern browser, optional Python loopback server; external documents require internet",
+  "entries": [
+    {
+      "title": "Find an invention",
+      "desc": "Search Tesla's patents by number or subject. Open original documents when online.",
+      "page": "library",
+      "state": "Index available; original scans external."
+    },
+    {
+      "title": "Explore how something works",
+      "desc": "Browse inventors, mechanisms and proposed experiments by subject.",
+      "href": "collections/atlas.html",
+      "state": "Research index and proposals; not proven results."
+    },
+    {
+      "title": "Work out how to build something",
+      "desc": "Describe your problem, what you have, and what a successful test would look like.",
+      "href": "construction/index.html",
+      "state": "Local planning tool; no hardware control."
+    },
+    {
+      "title": "Record an experiment",
+      "desc": "Keep a private notebook of measurements, observations and uncertainties.",
+      "page": "bench",
+      "state": "Local browser storage; export a backup."
+    },
+    {
+      "title": "Get another perspective",
+      "desc": "Prepare a question for a specialized research or reasoning instrument.",
+      "href": "reasoning/index.html",
+      "state": "Manual handoff; no automatic AI connection."
+    },
+    {
+      "title": "Share a useful idea",
+      "desc": "Offer a capability or describe an unsolved problem for someone else to consider.",
+      "href": "mesh/index.html",
+      "state": "Local export only; no live participant network."
+    },
+    {
+      "title": "Keep a discovery",
+      "desc": "Preserve a method, its evidence, instructions and limitations for later reuse.",
+      "href": "permanence/index.html",
+      "state": "Local review and export; not independent validation."
+    },
+    {
+      "title": "Understand the parts",
+      "desc": "Inspect reusable mathematical operations and how they relate to one another.",
+      "href": "dictionary/index.html",
+      "state": "Experimental synthetic examples, held for review."
+    }
+  ],
+  "notes": "Human-readable map, not authenticated provenance or proof of readiness. No live integrations or physical experiment results inferred."
+}
